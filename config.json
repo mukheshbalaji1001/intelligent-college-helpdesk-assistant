@@ -1,0 +1,19 @@
+{
+  "app_name": "Intelligent College Helpdesk Assistant",
+  "knowledge_base_path": "data/knowledge_base.json",
+  "test_dataset_path": "data/test_queries.json",
+  "similarity_threshold": 0.38,
+  "ambiguity_threshold": 0.50,
+  "ambiguity_margin": 0.06,
+  "top_k": 3,
+  "answer_weight": 0.70,
+  "tfidf_weights": {
+    "word": 0.65,
+    "char": 0.35
+  },
+  "spell_correction": {
+    "enabled": true,
+    "min_word_length": 4,
+    "cutoff": 0.76
+  }
+}

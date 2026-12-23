@@ -1,0 +1,586 @@
+[
+  {
+    "id": "T01",
+    "query": "Which firms hire graduates during campus recruitment?",
+    "type": "paraphrase",
+    "expected_id": "PLC001",
+    "expected_category": "Placements",
+    "in_scope": true,
+    "notes": "Synonyms: firms/companies, hire/recruit, graduates/students"
+  },
+  {
+    "id": "T02",
+    "query": "How much money do I have to pay every year for B.Tech?",
+    "type": "paraphrase",
+    "expected_id": "ADM004",
+    "expected_category": "Admissions",
+    "in_scope": true,
+    "notes": "Natural phrasing for annual tuition fee"
+  },
+  {
+    "id": "T03",
+    "query": "What percentage of classes do I need to attend to write exams?",
+    "type": "paraphrase",
+    "expected_id": "ACA002",
+    "expected_category": "Academics",
+    "in_scope": true,
+    "notes": "Paraphrase for minimum attendance requirement"
+  },
+  {
+    "id": "T04",
+    "query": "When can I grab books from the library and how long can I keep them?",
+    "type": "paraphrase",
+    "expected_id": "FAC001",
+    "expected_category": "Campus Facilities",
+    "in_scope": true,
+    "notes": "Informal paraphrase for library timings and borrowing"
+  },
+  {
+    "id": "T05",
+    "query": "I want my exam paper checked again, what is the fee?",
+    "type": "paraphrase",
+    "expected_id": "EXM004",
+    "expected_category": "Examinations",
+    "in_scope": true,
+    "notes": "Paraphrase for revaluation"
+  },
+  {
+    "id": "T06",
+    "query": "If I cancel my seat before classes start, will they return my fee?",
+    "type": "paraphrase",
+    "expected_id": "ADM008",
+    "expected_category": "Admissions",
+    "in_scope": true,
+    "notes": "Paraphrase for fee refund policy"
+  },
+  {
+    "id": "T07",
+    "query": "Are there special financial grants for women studying engineering?",
+    "type": "paraphrase",
+    "expected_id": "SCH005",
+    "expected_category": "Scholarships",
+    "in_scope": true,
+    "notes": "Paraphrase for female engineering scholarships"
+  },
+  {
+    "id": "T08",
+    "query": "How do diploma graduates enter straight into the second year?",
+    "type": "paraphrase",
+    "expected_id": "ADM006",
+    "expected_category": "Admissions",
+    "in_scope": true,
+    "notes": "Paraphrase for lateral entry"
+  },
+  {
+    "id": "T09",
+    "query": "What is the typical salary package students receive after graduating?",
+    "type": "paraphrase",
+    "expected_id": "PLC002",
+    "expected_category": "Placements",
+    "in_scope": true,
+    "notes": "Paraphrase for average and highest package"
+  },
+  {
+    "id": "T10",
+    "query": "Is a summer company training required to earn the degree?",
+    "type": "paraphrase",
+    "expected_id": "ACA008",
+    "expected_category": "Academics",
+    "in_scope": true,
+    "notes": "Paraphrase for mandatory summer internship"
+  },
+  {
+    "id": "T11",
+    "query": "What rules apply if someone gets caught copying during finals?",
+    "type": "paraphrase",
+    "expected_id": "EXM010",
+    "expected_category": "Examinations",
+    "in_scope": true,
+    "notes": "Paraphrase for exam malpractice"
+  },
+  {
+    "id": "T12",
+    "query": "Does the college help students get a bank loan letter?",
+    "type": "paraphrase",
+    "expected_id": "SCH009",
+    "expected_category": "Scholarships",
+    "in_scope": true,
+    "notes": "Paraphrase for education loan documentation"
+  },
+  {
+    "id": "T13",
+    "query": "Can I talk to a therapist or counselor privately if I feel stressed?",
+    "type": "paraphrase",
+    "expected_id": "FAC012",
+    "expected_category": "Campus Facilities",
+    "in_scope": true,
+    "notes": "Paraphrase for campus counseling support"
+  },
+  {
+    "id": "T14",
+    "query": "How do I switch my stream from Mechanical to CSE after year one?",
+    "type": "paraphrase",
+    "expected_id": "ADM007",
+    "expected_category": "Admissions",
+    "in_scope": true,
+    "notes": "Paraphrase for branch change"
+  },
+  {
+    "id": "T15",
+    "query": "wher can i downlod my exam hll tcket?",
+    "type": "spelling_error",
+    "expected_id": "EXM003",
+    "expected_category": "Examinations",
+    "in_scope": true,
+    "notes": "Multiple typos: wher, downlod, hll, tcket"
+  },
+  {
+    "id": "T16",
+    "query": "what is the scholership dedline for this yr?",
+    "type": "spelling_error",
+    "expected_id": "SCH004",
+    "expected_category": "Scholarships",
+    "in_scope": true,
+    "notes": "Typos: scholership, dedline, yr"
+  },
+  {
+    "id": "T17",
+    "query": "how much is the hostle and mes fee per anm?",
+    "type": "spelling_error",
+    "expected_id": "FAC002",
+    "expected_category": "Campus Facilities",
+    "in_scope": true,
+    "notes": "Typos: hostle, mes, anm"
+  },
+  {
+    "id": "T18",
+    "query": "eligiblity criterias for campuss placments?",
+    "type": "spelling_error",
+    "expected_id": "PLC003",
+    "expected_category": "Placements",
+    "in_scope": true,
+    "notes": "Typos: eligiblity, criterias, campuss, placments"
+  },
+  {
+    "id": "T19",
+    "query": "documnts needed during admision councling",
+    "type": "spelling_error",
+    "expected_id": "ADM003",
+    "expected_category": "Admissions",
+    "in_scope": true,
+    "notes": "Typos: documnts, admision, councling"
+  },
+  {
+    "id": "T20",
+    "query": "how to aplly for supplimentary backlg exms",
+    "type": "spelling_error",
+    "expected_id": "EXM005",
+    "expected_category": "Examinations",
+    "in_scope": true,
+    "notes": "Typos: aplly, supplimentary, backlg, exms"
+  },
+  {
+    "id": "T21",
+    "query": "is colge buss trasnport availble from city?",
+    "type": "spelling_error",
+    "expected_id": "FAC004",
+    "expected_category": "Campus Facilities",
+    "in_scope": true,
+    "notes": "Typos: colge, buss, trasnport, availble"
+  },
+  {
+    "id": "T22",
+    "query": "how is cgpa calculatd under cbcs grding?",
+    "type": "spelling_error",
+    "expected_id": "ACA004",
+    "expected_category": "Academics",
+    "in_scope": true,
+    "notes": "Typos: calculatd, grding"
+  },
+  {
+    "id": "T23",
+    "query": "can i connet to campus wfi netwrk?",
+    "type": "spelling_error",
+    "expected_id": "FAC003",
+    "expected_category": "Campus Facilities",
+    "in_scope": true,
+    "notes": "Typos: connet, wfi, netwrk"
+  },
+  {
+    "id": "T24",
+    "query": "merit schlrship for high cgpa topers",
+    "type": "spelling_error",
+    "expected_id": "SCH001",
+    "expected_category": "Scholarships",
+    "in_scope": true,
+    "notes": "Typos: schlrship, topers"
+  },
+  {
+    "id": "T25",
+    "query": "What is the minimum CGPA requirement?",
+    "type": "ambiguous",
+    "expected_id": "PLC003",
+    "expected_category": "Placements",
+    "acceptable_ids": [
+      "PLC003",
+      "ADM007",
+      "SCH006",
+      "SCH001"
+    ],
+    "in_scope": true,
+    "notes": "Ambiguous: CGPA applies to placements, branch change, and scholarship renewal"
+  },
+  {
+    "id": "T26",
+    "query": "What documents do I need?",
+    "type": "ambiguous",
+    "expected_id": "ADM003",
+    "expected_category": "Admissions",
+    "acceptable_ids": [
+      "ADM003",
+      "SCH008",
+      "PLC009"
+    ],
+    "in_scope": true,
+    "notes": "Ambiguous: documents required for admissions, scholarships, or interviews"
+  },
+  {
+    "id": "T27",
+    "query": "How do I contact the office?",
+    "type": "ambiguous",
+    "expected_id": "ADM010",
+    "expected_category": "Admissions",
+    "acceptable_ids": [
+      "ADM010",
+      "PLC011",
+      "SCH012",
+      "EXM012"
+    ],
+    "in_scope": true,
+    "notes": "Ambiguous: could be admissions, T&P, scholarship, or exam cell"
+  },
+  {
+    "id": "T28",
+    "query": "What is the deadline?",
+    "type": "ambiguous",
+    "expected_id": "ADM005",
+    "expected_category": "Admissions",
+    "acceptable_ids": [
+      "ADM005",
+      "SCH004",
+      "EXM004"
+    ],
+    "in_scope": true,
+    "notes": "Ambiguous: deadline for admission, scholarship, or revaluation"
+  },
+  {
+    "id": "T29",
+    "query": "Tell me about the fees",
+    "type": "ambiguous",
+    "expected_id": "ADM004",
+    "expected_category": "Admissions",
+    "acceptable_ids": [
+      "ADM004",
+      "ADM012",
+      "FAC002",
+      "FAC004",
+      "EXM004",
+      "EXM005"
+    ],
+    "in_scope": true,
+    "notes": "Ambiguous: tuition, application, hostel, bus, or exam fees"
+  },
+  {
+    "id": "T30",
+    "query": "What are the internship details?",
+    "type": "ambiguous",
+    "expected_id": "ACA008",
+    "expected_category": "Academics",
+    "acceptable_ids": [
+      "ACA008",
+      "PLC007"
+    ],
+    "in_scope": true,
+    "notes": "Ambiguous: mandatory summer academic internship vs placement PPO internships"
+  },
+  {
+    "id": "T31",
+    "query": "I lost something, how do I get a duplicate?",
+    "type": "ambiguous",
+    "expected_id": "FAC009",
+    "expected_category": "Campus Facilities",
+    "acceptable_ids": [
+      "FAC009",
+      "EXM011"
+    ],
+    "in_scope": true,
+    "notes": "Ambiguous: duplicate ID card vs duplicate marks card"
+  },
+  {
+    "id": "T32",
+    "query": "What is the policy for backlogs?",
+    "type": "ambiguous",
+    "expected_id": "EXM005",
+    "expected_category": "Examinations",
+    "acceptable_ids": [
+      "EXM005",
+      "ACA012",
+      "PLC003",
+      "SCH006"
+    ],
+    "in_scope": true,
+    "notes": "Ambiguous: backlog exam registration vs promotion vs placement vs scholarship"
+  },
+  {
+    "id": "T33",
+    "query": "Can you book a flight ticket for me?",
+    "type": "out_of_scope",
+    "expected_id": null,
+    "expected_category": null,
+    "in_scope": false,
+    "notes": "Exact illustrative example from assignment brief"
+  },
+  {
+    "id": "T34",
+    "query": "What is the weather forecast in Mumbai tomorrow?",
+    "type": "out_of_scope",
+    "expected_id": null,
+    "expected_category": null,
+    "in_scope": false,
+    "notes": "General weather query"
+  },
+  {
+    "id": "T35",
+    "query": "Write a Python function to reverse a linked list.",
+    "type": "out_of_scope",
+    "expected_id": null,
+    "expected_category": null,
+    "in_scope": false,
+    "notes": "Coding/homework help out of scope"
+  },
+  {
+    "id": "T36",
+    "query": "Who won the FIFA World Cup in 2022?",
+    "type": "out_of_scope",
+    "expected_id": null,
+    "expected_category": null,
+    "in_scope": false,
+    "notes": "Sports trivia"
+  },
+  {
+    "id": "T37",
+    "query": "Recommend a good recipe for chicken biryani.",
+    "type": "out_of_scope",
+    "expected_id": null,
+    "expected_category": null,
+    "in_scope": false,
+    "notes": "Cooking recipe unrelated to college canteen"
+  },
+  {
+    "id": "T38",
+    "query": "Should I invest in Bitcoin or Tesla stock right now?",
+    "type": "out_of_scope",
+    "expected_id": null,
+    "expected_category": null,
+    "in_scope": false,
+    "notes": "Financial/crypto investment advice"
+  },
+  {
+    "id": "T39",
+    "query": "Tell me a funny joke about programmers.",
+    "type": "out_of_scope",
+    "expected_id": null,
+    "expected_category": null,
+    "in_scope": false,
+    "notes": "Entertainment/chitchat"
+  },
+  {
+    "id": "T40",
+    "query": "How do I reset my Netflix account password?",
+    "type": "out_of_scope",
+    "expected_id": null,
+    "expected_category": null,
+    "in_scope": false,
+    "notes": "Adversarial: contains 'reset' and 'password' like Wi-Fi FAQ"
+  },
+  {
+    "id": "T41",
+    "query": "What is the capital city of France?",
+    "type": "out_of_scope",
+    "expected_id": null,
+    "expected_category": null,
+    "in_scope": false,
+    "notes": "General geography trivia"
+  },
+  {
+    "id": "T42",
+    "query": "Order a pepperoni pizza to my home address.",
+    "type": "out_of_scope",
+    "expected_id": null,
+    "expected_category": null,
+    "in_scope": false,
+    "notes": "Food delivery action out of scope"
+  },
+  {
+    "id": "T43",
+    "query": "What are the best places to visit in Goa for a weekend trip?",
+    "type": "out_of_scope",
+    "expected_id": null,
+    "expected_category": null,
+    "in_scope": false,
+    "notes": "Travel query"
+  },
+  {
+    "id": "T44",
+    "query": "How do I apply for a passport renewal at the embassy?",
+    "type": "out_of_scope",
+    "expected_id": null,
+    "expected_category": null,
+    "in_scope": false,
+    "notes": "Adversarial: contains 'apply' and 'renewal' like scholarship FAQ"
+  },
+  {
+    "id": "T45",
+    "query": "What companies usually recruit students from this college?",
+    "type": "direct",
+    "expected_id": "PLC001",
+    "expected_category": "Placements",
+    "in_scope": true,
+    "notes": "Illustrative example from assignment brief"
+  },
+  {
+    "id": "T46",
+    "query": "What are the passing marks for semester exams?",
+    "type": "direct",
+    "expected_id": "EXM002",
+    "expected_category": "Examinations",
+    "in_scope": true,
+    "notes": "Direct exam query"
+  },
+  {
+    "id": "T47",
+    "query": "Are government scholarships accepted like NSP?",
+    "type": "direct",
+    "expected_id": "SCH002",
+    "expected_category": "Scholarships",
+    "in_scope": true,
+    "notes": "Direct scholarship query"
+  },
+  {
+    "id": "T48",
+    "query": "Where can I download the semester syllabus?",
+    "type": "direct",
+    "expected_id": "ACA003",
+    "expected_category": "Academics",
+    "in_scope": true,
+    "notes": "Direct academics query"
+  },
+  {
+    "id": "T49",
+    "query": "What sports and gym facilities are available?",
+    "type": "direct",
+    "expected_id": "FAC006",
+    "expected_category": "Campus Facilities",
+    "in_scope": true,
+    "notes": "Direct campus facilities query"
+  },
+  {
+    "id": "T50",
+    "query": "What is the admission eligibility for B.Tech?",
+    "type": "direct",
+    "expected_id": "ADM002",
+    "expected_category": "Admissions",
+    "in_scope": true,
+    "notes": "Direct admissions query"
+  },
+  {
+    "id": "T51",
+    "query": "What are the college timings?",
+    "type": "out_of_scope",
+    "expected_id": null,
+    "expected_category": null,
+    "in_scope": false,
+    "notes": "Related-but-missing: overall college working hours are not in KB (must not return gym/sports/library)"
+  },
+  {
+    "id": "T52",
+    "query": "What are the working hours of the college?",
+    "type": "out_of_scope",
+    "expected_id": null,
+    "expected_category": null,
+    "in_scope": false,
+    "notes": "Related-but-missing: must not return faculty office hours"
+  },
+  {
+    "id": "T53",
+    "query": "When does the college open and close?",
+    "type": "out_of_scope",
+    "expected_id": null,
+    "expected_category": null,
+    "in_scope": false,
+    "notes": "Related-but-missing: lexical overlap with library open/close phrasing"
+  },
+  {
+    "id": "T54",
+    "query": "What time does the gym open?",
+    "type": "paraphrase",
+    "expected_id": "FAC006",
+    "expected_category": "Campus Facilities",
+    "in_scope": true,
+    "notes": "Specific facility timing present in FAC006 (gymnasium 6:00 AM - 9:00 AM)"
+  },
+  {
+    "id": "T55",
+    "query": "What are the library timings?",
+    "type": "paraphrase",
+    "expected_id": "FAC001",
+    "expected_category": "Campus Facilities",
+    "in_scope": true,
+    "notes": "Specific facility timing present in FAC001 (8:00 AM - 9:00 PM)"
+  },
+  {
+    "id": "T56",
+    "query": "When do sports facilities close?",
+    "type": "out_of_scope",
+    "expected_id": null,
+    "expected_category": null,
+    "in_scope": false,
+    "notes": "Related-but-missing: FAC006 gives gymnasium hours only, not outdoor/indoor sports closing time"
+  },
+  {
+    "id": "T57",
+    "query": "What are the examination timings?",
+    "type": "out_of_scope",
+    "expected_id": null,
+    "expected_category": null,
+    "in_scope": false,
+    "notes": "Related-but-missing: EXM007 explains where timetables are posted, EXM012 gives office hours, not exam timings"
+  },
+  {
+    "id": "T58",
+    "query": "What is the hostel curfew time?",
+    "type": "out_of_scope",
+    "expected_id": null,
+    "expected_category": null,
+    "in_scope": false,
+    "notes": "Related-but-missing: hostel FAQ does not state curfew time"
+  },
+  {
+    "id": "T59",
+    "query": "Is there a swimming pool on campus?",
+    "type": "out_of_scope",
+    "expected_id": null,
+    "expected_category": null,
+    "in_scope": false,
+    "notes": "Related-but-missing: sports FAQ does not mention swimming pool"
+  },
+  {
+    "id": "T60",
+    "query": "Does the college have an ATM on campus?",
+    "type": "out_of_scope",
+    "expected_id": null,
+    "expected_category": null,
+    "in_scope": false,
+    "notes": "Related-but-missing: hostel/facilities FAQs do not mention ATM"
+  }
+]

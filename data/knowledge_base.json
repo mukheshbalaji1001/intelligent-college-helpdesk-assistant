@@ -1,0 +1,1367 @@
+[
+  {
+    "id": "ADM001",
+    "category": "Admissions",
+    "question": "What is the admission process for B.Tech programs?",
+    "answer": "B.Tech admissions are based on national/state entrance exam ranks (such as JEE Main or the state CET), followed by centralized online counseling, document verification, and seat confirmation fee payment. Direct merit-based applications are also accepted for management/institute-level quota seats through the Admissions Portal.",
+    "paraphrases": [
+      "How do I apply for B.Tech admission?",
+      "What are the steps to get admitted into engineering?",
+      "How can I join the B.Tech course at this college?",
+      "How do I get enrolled in this college?"
+    ],
+    "tags": [
+      "btech",
+      "application",
+      "counseling",
+      "jee",
+      "cet"
+    ]
+  },
+  {
+    "id": "ADM002",
+    "category": "Admissions",
+    "question": "What are the eligibility criteria for undergraduate admission?",
+    "answer": "Candidates must have passed 10+2 (or equivalent) with Physics, Mathematics, and Chemistry/Computer Science/Biology as core subjects, securing at least 50% aggregate marks (45% for reserved categories) along with a valid entrance examination score.",
+    "paraphrases": [
+      "What minimum marks are needed to apply?",
+      "Am I eligible to join B.Tech after 12th?",
+      "What qualifications are required for UG admission?"
+    ],
+    "tags": [
+      "eligibility",
+      "marks",
+      "12th",
+      "qualification",
+      "criteria"
+    ]
+  },
+  {
+    "id": "ADM003",
+    "category": "Admissions",
+    "question": "What documents are required during admission counseling?",
+    "answer": "Please bring original and self-attested copies of your 10th and 12th mark sheets, entrance exam scorecard, transfer certificate, migration certificate, conduct certificate, Aadhaar/ID proof, category certificate (if applicable), income certificate (for fee waivers), and six passport-size photographs.",
+    "paraphrases": [
+      "Which certificates do I need to submit at admission?",
+      "Document checklist for joining college",
+      "What paperwork is required for verification?"
+    ],
+    "tags": [
+      "documents",
+      "certificates",
+      "verification",
+      "marksheet",
+      "tc"
+    ]
+  },
+  {
+    "id": "ADM004",
+    "category": "Admissions",
+    "question": "What is the annual tuition fee structure for B.Tech?",
+    "answer": "The annual tuition fee for B.Tech programs is INR 1,25,000 per year (payable semester-wise at INR 62,500). Additional one-time admission and caution deposit charges of INR 10,000 apply in the first semester; caution deposit is refundable upon graduation.",
+    "paraphrases": [
+      "How much are the college fees per year?",
+      "What is the cost of studying B.Tech here?",
+      "Tell me the semester fee and tuition charges.",
+      "What is the fee structure?",
+      "What are the college fees?",
+      "How much is the tuition fee?",
+      "What is the annual course fee?",
+      "How much do I pay per year for B.Tech?"
+    ],
+    "tags": [
+      "fees",
+      "tuition",
+      "cost",
+      "payment",
+      "caution deposit"
+    ]
+  },
+  {
+    "id": "ADM005",
+    "category": "Admissions",
+    "question": "When do applications open and what is the admission deadline?",
+    "answer": "Online applications typically open in April each year and close in late June for the regular round. Spot/vacant-seat counseling rounds are conducted in July–August depending on seat availability. Exact dates are published on the college Admissions Portal.",
+    "paraphrases": [
+      "What is the last date to apply for admission?",
+      "When does the admission window open and close?",
+      "Admission schedule and important deadlines"
+    ],
+    "tags": [
+      "deadline",
+      "last date",
+      "schedule",
+      "apply",
+      "dates"
+    ]
+  },
+  {
+    "id": "ADM006",
+    "category": "Admissions",
+    "question": "Is lateral entry admission available for diploma holders?",
+    "answer": "Yes. Diploma holders in Engineering with at least 50% aggregate marks (45% for reserved categories) can join directly in the second year (Semester III) through the state lateral entry entrance exam and counseling process.",
+    "paraphrases": [
+      "Can diploma students join directly in 2nd year?",
+      "Do you offer lateral entry into B.Tech?",
+      "Direct second year admission rules for diploma"
+    ],
+    "tags": [
+      "lateral entry",
+      "diploma",
+      "second year",
+      "direct admission"
+    ]
+  },
+  {
+    "id": "ADM007",
+    "category": "Admissions",
+    "question": "How can I apply for a branch change after the first year?",
+    "answer": "Students with no active backlogs and a minimum CGPA of 8.0 after Semester II may apply for a branch change before Semester III begins. Allotment is strictly merit-based and subject to seat availability in the target department.",
+    "paraphrases": [
+      "Can I switch my engineering department after first year?",
+      "Rules for changing major or branch in 2nd year",
+      "Minimum CGPA needed for branch sliding"
+    ],
+    "tags": [
+      "branch change",
+      "department switch",
+      "sliding",
+      "cgpa"
+    ]
+  },
+  {
+    "id": "ADM008",
+    "category": "Admissions",
+    "question": "What is the fee refund policy if I cancel my admission?",
+    "answer": "Admissions canceled 15 days or more before the formal commencement of classes receive a full refund after deducting INR 1,000 as a processing fee. Partial refunds follow AICTE norms based on the date of withdrawal. Refunds are processed within 30 working days.",
+    "paraphrases": [
+      "Will I get my money back if I withdraw admission?",
+      "How do I cancel my seat and get a fee refund?",
+      "Cancellation and refund rules for newly admitted students"
+    ],
+    "tags": [
+      "refund",
+      "cancel",
+      "withdrawal",
+      "aicte"
+    ]
+  },
+  {
+    "id": "ADM009",
+    "category": "Admissions",
+    "question": "Are seats reserved for SC, ST, OBC, and EWS categories?",
+    "answer": "Yes. The college follows government reservation norms across SC, ST, OBC-NCL, EWS, and PwD categories. Valid, up-to-date government certificates must be produced during document verification to claim reserved seats.",
+    "paraphrases": [
+      "What is the reservation quota policy?",
+      "Do you have reserved seats for OBC SC ST EWS?",
+      "Category-wise seat reservation guidelines"
+    ],
+    "tags": [
+      "reservation",
+      "quota",
+      "sc",
+      "st",
+      "obc",
+      "ews",
+      "pwd"
+    ]
+  },
+  {
+    "id": "ADM010",
+    "category": "Admissions",
+    "question": "How do I contact the admissions office for help?",
+    "answer": "You can reach the Admissions Office Monday through Saturday, 9:30 AM to 5:00 PM, at Room 102 (Admin Block), by phone at +91-80-4000-1122, or by email at admissions@college.edu.in.",
+    "paraphrases": [
+      "Admissions office phone number and email",
+      "Where is the admission desk located?",
+      "How can I speak to an admission counselor?"
+    ],
+    "tags": [
+      "contact",
+      "phone",
+      "email",
+      "office",
+      "counselor"
+    ]
+  },
+  {
+    "id": "ADM011",
+    "category": "Admissions",
+    "question": "Does the college offer postgraduate M.Tech or MBA programs?",
+    "answer": "Yes. The college offers 2-year M.Tech programs in Computer Science and Data Science (GATE/PGCET-based) as well as a 2-year MBA program (CAT/MAT/CMAT/KMAT-based). Separate application forms are available on the Admissions Portal.",
+    "paraphrases": [
+      "Can I do Masters or M.Tech at this college?",
+      "What PG courses are available?",
+      "How to apply for MBA or M.Tech?"
+    ],
+    "tags": [
+      "mtech",
+      "mba",
+      "postgraduate",
+      "pg",
+      "gate",
+      "cat"
+    ]
+  },
+  {
+    "id": "ADM012",
+    "category": "Admissions",
+    "question": "Is there an application fee for submitting the admission form?",
+    "answer": "Yes. The non-refundable online application fee is INR 1,000 for General/OBC candidates and INR 500 for SC/ST/PwD candidates. Payment is accepted via UPI, net banking, debit card, or credit card.",
+    "paraphrases": [
+      "How much does the registration form cost?",
+      "Do I need to pay to submit the application?",
+      "Admission form fee and payment modes"
+    ],
+    "tags": [
+      "application fee",
+      "form cost",
+      "upi",
+      "payment"
+    ]
+  },
+  {
+    "id": "ACA001",
+    "category": "Academics",
+    "question": "What engineering departments and courses are offered?",
+    "answer": "The college offers the following programs:\n\nUndergraduate:\n- B.Tech in Computer Science & Engineering (CSE)\n- B.Tech in Artificial Intelligence & Data Science (AI&DS)\n- B.Tech in Electronics & Communication (ECE)\n- B.Tech in Information Science (ISE)\n- B.Tech in Mechanical Engineering (ME)\n- B.Tech in Civil Engineering (CE)\n\nPostgraduate:\n- M.Tech in Computer Science\n- M.Tech in Data Science\n- MBA\n\nFor postgraduate admissions, separate application forms and applicable entrance requirements are provided through the Admissions Portal.",
+    "paraphrases": [
+      "Which branches are available in B.Tech?",
+      "List of programs and majors taught here",
+      "What degrees does the college offer?",
+      "What courses are available?",
+      "What all courses does the college offer?",
+      "Which UG and B.Tech programs are offered?",
+      "List all undergraduate courses offered by the college."
+    ],
+    "tags": [
+      "branches",
+      "departments",
+      "courses",
+      "cse",
+      "ai",
+      "ece",
+      "mechanical"
+    ]
+  },
+  {
+    "id": "ACA002",
+    "category": "Academics",
+    "question": "What is the minimum attendance requirement to sit for exams?",
+    "answer": "Students must maintain at least 75% attendance in each theory and laboratory course. Attendance between 65% and 74% may be condoned only on genuine medical grounds approved by the Head of Department and Principal with supporting hospital certificates.",
+    "paraphrases": [
+      "How much attendance percentage is mandatory?",
+      "What happens if my attendance is below 75%?",
+      "Attendance shortage and medical condonation rules"
+    ],
+    "tags": [
+      "attendance",
+      "75%",
+      "shortage",
+      "medical",
+      "condonation"
+    ]
+  },
+  {
+    "id": "ACA003",
+    "category": "Academics",
+    "question": "Where can I download the semester syllabus and academic calendar?",
+    "answer": "Updated subject syllabi, credit structures, and the semester-wise academic calendar (including teaching weeks, holidays, and exam dates) are available in the Academics section of the Student LMS Portal.",
+    "paraphrases": [
+      "How do I get the course curriculum and syllabus?",
+      "Where is the academic schedule posted?",
+      "Download link for semester timetable and syllabus"
+    ],
+    "tags": [
+      "syllabus",
+      "calendar",
+      "curriculum",
+      "lms",
+      "schedule"
+    ]
+  },
+  {
+    "id": "ACA004",
+    "category": "Academics",
+    "question": "How is the CGPA and grading system calculated?",
+    "answer": "The college uses a 10-point Choice Based Credit System (CBCS). Letter grades O (10), A+ (9), A (8), B+ (7), B (6), C (5), and P (4) represent passing performance, while F (0) is fail. SGPA is the credit-weighted average per semester, and CGPA is the cumulative credit-weighted average across all completed semesters.",
+    "paraphrases": [
+      "Explain the 10-point grade scale and SGPA formula",
+      "How do I convert letter grades to CGPA?",
+      "Grading scheme under CBCS"
+    ],
+    "tags": [
+      "cgpa",
+      "sgpa",
+      "grading",
+      "cbcs",
+      "credits",
+      "formula"
+    ]
+  },
+  {
+    "id": "ACA005",
+    "category": "Academics",
+    "question": "How can I choose open electives or minor specialization courses?",
+    "answer": "Open elective and minor track selection opens on the Student Portal two weeks before the start of Semesters V, VI, and VII. Students select up to three ranked preferences; allocation is based on CGPA and lab/classroom capacity.",
+    "paraphrases": [
+      "When do we register for elective subjects?",
+      "Can I pursue a minor degree in AI or Data Science?",
+      "Process to opt for open electives"
+    ],
+    "tags": [
+      "electives",
+      "minor",
+      "specialization",
+      "registration",
+      "credits"
+    ]
+  },
+  {
+    "id": "ACA006",
+    "category": "Academics",
+    "question": "What is the credit requirement to graduate with a B.Tech degree?",
+    "answer": "Students must earn a total of 160 credits over 8 semesters, including mandatory core courses, electives, a mandatory 6-week summer internship, and a final-year capstone project to be eligible for graduation.",
+    "paraphrases": [
+      "How many total credits are needed to pass B.Tech?",
+      "Graduation requirements for engineering students",
+      "Is an internship mandatory for earning the degree?",
+      "How many semesters are there in B.Tech?"
+    ],
+    "tags": [
+      "credits",
+      "graduation",
+      "160",
+      "capstone",
+      "internship"
+    ]
+  },
+  {
+    "id": "ACA007",
+    "category": "Academics",
+    "question": "How do students get assigned a final-year project guide?",
+    "answer": "Before Semester VII begins, teams of 2 to 4 students submit a project abstract ranking three preferred faculty advisors. The Department Project Committee assigns guides based on research alignment, faculty bandwidth, and topic approval.",
+    "paraphrases": [
+      "How are capstone project mentors allotted?",
+      "Rules for forming final year project groups",
+      "Can we choose our own thesis supervisor?"
+    ],
+    "tags": [
+      "project",
+      "capstone",
+      "guide",
+      "advisor",
+      "mentor",
+      "final year"
+    ]
+  },
+  {
+    "id": "ACA008",
+    "category": "Academics",
+    "question": "Are summer internships mandatory for credit?",
+    "answer": "Yes. Every B.Tech student must complete a minimum 4 to 6 week industry or research internship between Semesters VI and VII (carrying 2 credits). Students must submit an offer letter, weekly logbooks, a completion certificate, and deliver a seminar.",
+    "paraphrases": [
+      "Do I have to complete an internship before graduation?",
+      "Internship credit rules and submission documents",
+      "When should we do the mandatory summer internship?"
+    ],
+    "tags": [
+      "internship",
+      "summer",
+      "credits",
+      "training",
+      "certificate"
+    ]
+  },
+  {
+    "id": "ACA009",
+    "category": "Academics",
+    "question": "How can I apply for a bonafide certificate or academic transcript?",
+    "answer": "Submit an online request under 'Academic Services' on the Student Portal and pay any applicable transcript fee (INR 200 per copy; bonafide certificates are free). Bonafide certificates are issued within 2 working days, and official transcripts within 5 working days from the Academic Section.",
+    "paraphrases": [
+      "Where do I get a bonafide letter from college?",
+      "Process to request official transcripts or study certificate",
+      "How long does it take to get a bonafide certificate?"
+    ],
+    "tags": [
+      "bonafide",
+      "transcript",
+      "certificate",
+      "academic section"
+    ]
+  },
+  {
+    "id": "ACA010",
+    "category": "Academics",
+    "question": "What are the faculty mentoring and office hours?",
+    "answer": "Every student is assigned a Faculty Proctor who conducts monthly academic progress reviews. General faculty consultation hours are held Tuesday to Friday between 3:30 PM and 5:00 PM in the respective department cabins, or by appointment via institutional email.",
+    "paraphrases": [
+      "When can I meet my professors for doubt clearing?",
+      "How does the faculty advisor or proctor system work?",
+      "Office hours for academic counseling"
+    ],
+    "tags": [
+      "faculty",
+      "proctor",
+      "mentor",
+      "office hours",
+      "doubts"
+    ]
+  },
+  {
+    "id": "ACA011",
+    "category": "Academics",
+    "question": "Does the college offer online certification courses like NPTEL or Coursera credits?",
+    "answer": "Yes. Students may earn up to 6 transferable elective credits through approved SWAYAM/NPTEL courses after getting prior approval from their Head of Department. Proctored exam pass certificates must be submitted before semester result consolidation.",
+    "paraphrases": [
+      "Can NPTEL certificates be transferred as college credits?",
+      "Are MOOCs like SWAYAM accepted for electives?",
+      "Rules for credit transfer from online courses"
+    ],
+    "tags": [
+      "nptel",
+      "swayam",
+      "mooc",
+      "online course",
+      "credit transfer"
+    ]
+  },
+  {
+    "id": "ACA012",
+    "category": "Academics",
+    "question": "What is the academic promotion policy to the next year?",
+    "answer": "Students must earn at least 50% of the credits offered in the current academic year (e.g., at least 20 out of 40 credits in Year 1) and must not have more than 4 active backlogs to be promoted to the next odd semester.",
+    "paraphrases": [
+      "How many backlogs are allowed for promotion?",
+      "What causes a year back?",
+      "Rules for advancing to the next academic year"
+    ],
+    "tags": [
+      "promotion",
+      "year back",
+      "backlog",
+      "credits"
+    ]
+  },
+  {
+    "id": "PLC001",
+    "category": "Placements",
+    "question": "Which companies usually recruit students from this college?",
+    "answer": "Over 120 companies participate in campus placements each year, including TCS, Infosys, Wipro, Accenture, Cognizant, Capgemini, Deloitte, Amazon, Microsoft, IBM, Bosch, and fast-growing product startups across software, analytics, and core engineering.",
+    "paraphrases": [
+      "What top recruiters visit the campus?",
+      "Give me a list of companies hiring here.",
+      "Who comes for campus placement drives?",
+      "Which organizations recruit graduates during campus recruitment?"
+    ],
+    "tags": [
+      "companies",
+      "recruiters",
+      "hiring",
+      "tcs",
+      "infosys",
+      "amazon"
+    ]
+  },
+  {
+    "id": "PLC002",
+    "category": "Placements",
+    "question": "What is the average and highest salary package offered in placements?",
+    "answer": "For the most recent placement cycle, the average annual CTC was INR 7.4 LPA, the median package was INR 6.2 LPA, and the highest domestic package reached INR 38 LPA (with overall placement rate around 88% of eligible registered students).",
+    "paraphrases": [
+      "What package do B.Tech graduates usually get?",
+      "Tell me the highest CTC and average placement salary.",
+      "Placement statistics and salary figures",
+      "What percentage of students get placed?"
+    ],
+    "tags": [
+      "salary",
+      "package",
+      "ctc",
+      "average",
+      "highest",
+      "lpa",
+      "stats"
+    ]
+  },
+  {
+    "id": "PLC003",
+    "category": "Placements",
+    "question": "What are the eligibility criteria to sit for campus placements?",
+    "answer": "Generally, students must register with the Training & Placement (T&P) Cell, maintain a minimum CGPA of 6.0 (some product companies require 7.0 or 7.5+), have no active backlogs at the time of interview, and maintain at least 75% attendance in pre-placement training sessions.",
+    "paraphrases": [
+      "Who is allowed to attend placement drives?",
+      "Minimum CGPA needed for campus hiring",
+      "Can students with backlogs sit for placements?"
+    ],
+    "tags": [
+      "eligibility",
+      "cgpa",
+      "backlogs",
+      "placement rules"
+    ]
+  },
+  {
+    "id": "PLC004",
+    "category": "Placements",
+    "question": "How do I register for the Training and Placement Cell?",
+    "answer": "Placement registration opens at the end of Semester VI via the T&P Placement Portal. Students must upload their verified resume in the college template, enter academic marks accurately, sign the placement policy undertaking, and pay no registration fee.",
+    "paraphrases": [
+      "Where can I sign up for campus placements?",
+      "Registration process for final year placement season",
+      "How do I join the placement portal?"
+    ],
+    "tags": [
+      "register",
+      "t&p",
+      "placement cell",
+      "portal",
+      "resume"
+    ]
+  },
+  {
+    "id": "PLC005",
+    "category": "Placements",
+    "question": "What pre-placement training and mock interviews does the college provide?",
+    "answer": "Starting in Semester V, the T&P Cell conducts aptitude bootcamps, data structures & algorithms coding labs, SQL/Python workshops, group discussion clinics, resume review sessions, and 1-on-1 mock technical/HR interviews with industry alumni.",
+    "paraphrases": [
+      "Does the college help prepare for coding rounds and interviews?",
+      "What aptitude and soft skills training is offered?",
+      "Mock interview and placement preparation support"
+    ],
+    "tags": [
+      "training",
+      "mock interview",
+      "aptitude",
+      "coding",
+      "preparation",
+      "dsa"
+    ]
+  },
+  {
+    "id": "PLC006",
+    "category": "Placements",
+    "question": "What is the dream company or multiple-offer policy?",
+    "answer": "The college follows a 'One Student, One Offer' baseline rule. However, students placed in a regular offer (below INR 6 LPA) may apply for Dream offers (INR 6–12 LPA), and any placed student may apply for Super Dream offers (above INR 12 LPA).",
+    "paraphrases": [
+      "Can I attend another interview if I already have a job offer?",
+      "Explain the dream and super dream placement rules.",
+      "Is there a cap on number of placement offers?"
+    ],
+    "tags": [
+      "multiple offer",
+      "dream",
+      "super dream",
+      "policy",
+      "one offer"
+    ]
+  },
+  {
+    "id": "PLC007",
+    "category": "Placements",
+    "question": "Does the college assist with paid internships and PPO opportunities?",
+    "answer": "Yes. Several recruiters offer 6-month final-semester internships and summer internships with stipends ranging from INR 15,000 to INR 80,000 per month, many of which convert into Pre-Placement Offers (PPOs) based on performance.",
+    "paraphrases": [
+      "How do I get a PPO through campus hiring?",
+      "Do companies hire interns during placement season?",
+      "Stipend and 6-month internship support from T&P"
+    ],
+    "tags": [
+      "ppo",
+      "internship",
+      "stipend",
+      "pre-placement offer"
+    ]
+  },
+  {
+    "id": "PLC008",
+    "category": "Placements",
+    "question": "Are placement opportunities available for non-CS branches like Mechanical and Civil?",
+    "answer": "Yes. Core recruiters such as Bosch, Tata Motors, L&T, Honeywell, Ashok Leyland, and ABB visit for core roles, and non-CS students who clear coding/aptitude assessments are also eligible for most IT, consulting, and analytics companies.",
+    "paraphrases": [
+      "Do core companies hire Mechanical, Civil, and ECE students?",
+      "Can non-CSE branches apply for software roles?",
+      "Placements for core engineering departments"
+    ],
+    "tags": [
+      "core",
+      "mechanical",
+      "civil",
+      "ece",
+      "non-cs"
+    ]
+  },
+  {
+    "id": "PLC009",
+    "category": "Placements",
+    "question": "What documents should I carry on the day of a campus placement interview?",
+    "answer": "Carry three printed copies of your updated resume, your college ID card, government photo ID, photocopies of 10th/12th/semester mark sheets, internship or project certificates, and two passport-size photographs, while wearing formal attire.",
+    "paraphrases": [
+      "Interview day checklist and dress code",
+      "What do I need to bring for campus recruitment?",
+      "Documents required for HR round"
+    ],
+    "tags": [
+      "documents",
+      "dress code",
+      "resume",
+      "interview day"
+    ]
+  },
+  {
+    "id": "PLC010",
+    "category": "Placements",
+    "question": "When does the campus placement season start?",
+    "answer": "Phase 1 of campus placements typically begins in August (start of Semester VII) with Super Dream and product companies, followed by mass recruiters and core engineering drives through December, and Phase 2 continues from January to April.",
+    "paraphrases": [
+      "In which semester do companies start visiting?",
+      "Placement timeline and season dates",
+      "When do final year drives begin?"
+    ],
+    "tags": [
+      "timeline",
+      "start date",
+      "season",
+      "semester 7"
+    ]
+  },
+  {
+    "id": "PLC011",
+    "category": "Placements",
+    "question": "How can I contact the Training and Placement Officer?",
+    "answer": "The Training & Placement Office is located in Block C, Ground Floor (Room C-004). You can email placements@college.edu.in or call +91-80-4000-2244 during office hours (9:30 AM – 5:00 PM, Monday–Friday).",
+    "paraphrases": [
+      "Placement cell email address and phone number",
+      "Where is the T&P office on campus?",
+      "How to reach the placement coordinator?"
+    ],
+    "tags": [
+      "contact",
+      "tpo",
+      "placement office",
+      "email",
+      "phone"
+    ]
+  },
+  {
+    "id": "PLC012",
+    "category": "Placements",
+    "question": "Does the college support higher studies or startup entrepreneurship instead of placements?",
+    "answer": "Yes. Students opting for higher studies (GATE, GRE, CAT) or entrepreneurship can sign an opt-out declaration with the T&P Cell. They can still access the Innovation & Incubation Center, alumni mentoring, and recommendation letter support.",
+    "paraphrases": [
+      "What if I want to prepare for MS or GATE instead of a job?",
+      "Help for student startups and incubation",
+      "Can I opt out of campus placements?"
+    ],
+    "tags": [
+      "higher studies",
+      "gate",
+      "gre",
+      "startup",
+      "incubation",
+      "opt out"
+    ]
+  },
+  {
+    "id": "SCH001",
+    "category": "Scholarships",
+    "question": "What scholarships are available for meritorious students?",
+    "answer": "The college offers Merit Tuition Fee Waivers of 25% to 100% for top rankers in entrance exams (top 5,000 JEE ranks / state CET top ranks) and semester toppers scoring above 9.0 CGPA with zero backlogs.",
+    "paraphrases": [
+      "Are there merit scholarships for high CGPA or rankers?",
+      "Does the college give fee waivers to toppers?",
+      "Financial awards for academic excellence",
+      "Does the college provide scholarships?",
+      "How do I get a scholarship?"
+    ],
+    "tags": [
+      "merit",
+      "scholarship",
+      "topper",
+      "waiver",
+      "cgpa"
+    ]
+  },
+  {
+    "id": "SCH002",
+    "category": "Scholarships",
+    "question": "Are government scholarships accepted at the college?",
+    "answer": "Yes. The Scholarship Cell actively facilitates applications for National Scholarship Portal (NSP) schemes, State Post-Matric scholarships for SC/ST/OBC/Minority students, Pragati (for girls in technical education), Saksham (for differently-abled students), and AICTE fee waiver schemes.",
+    "paraphrases": [
+      "Can I apply for NSP or state government scholarships?",
+      "Financial aid for SC ST OBC minority students",
+      "Does the college support Pragati and Saksham schemes?"
+    ],
+    "tags": [
+      "government",
+      "nsp",
+      "post-matric",
+      "pragati",
+      "saksham",
+      "aicte"
+    ]
+  },
+  {
+    "id": "SCH003",
+    "category": "Scholarships",
+    "question": "How do I apply for a need-based or financial aid scholarship?",
+    "answer": "Students with an annual family income below INR 4,00,000 can apply through the Scholarship Cell portal during August–September by submitting a valid Tahsildar/income certificate, bank statements, fee receipt, and latest mark sheets.",
+    "paraphrases": [
+      "Is there financial assistance for low-income families?",
+      "Income limit and process for need-based aid",
+      "How to get fee concession for financial hardship?"
+    ],
+    "tags": [
+      "need-based",
+      "financial aid",
+      "income",
+      "concession",
+      "low income"
+    ]
+  },
+  {
+    "id": "SCH004",
+    "category": "Scholarships",
+    "question": "What is the deadline to submit scholarship applications?",
+    "answer": "Institutional merit and need-based applications close on September 30 each academic year. Government portal (NSP and State) deadlines typically fall between October and December—check the Scholarship Cell noticeboard for official extensions.",
+    "paraphrases": [
+      "When is the last date for scholarship form submission?",
+      "Scholarship application closing dates",
+      "Until when can I apply for financial aid?"
+    ],
+    "tags": [
+      "deadline",
+      "last date",
+      "dates",
+      "september"
+    ]
+  },
+  {
+    "id": "SCH005",
+    "category": "Scholarships",
+    "question": "Are scholarships available specifically for female engineering students?",
+    "answer": "Yes. Beyond the AICTE Pragati Scholarship (INR 50,000 per year), the college provides the Women in STEM Grant offering up to 25% tuition relief to eligible female students based on combined merit and family income.",
+    "paraphrases": [
+      "Special financial aid for girls in B.Tech",
+      "Are there women in engineering scholarships?",
+      "Tuition discounts for female candidates"
+    ],
+    "tags": [
+      "girls",
+      "female",
+      "women",
+      "pragati",
+      "stem"
+    ]
+  },
+  {
+    "id": "SCH006",
+    "category": "Scholarships",
+    "question": "Can I renew my scholarship every academic year?",
+    "answer": "Yes. Renewals require maintaining a minimum 7.5 CGPA (8.5 for full merit waiver), at least 75% attendance, no disciplinary actions, and clearing all courses on the first attempt with no active backlogs.",
+    "paraphrases": [
+      "What conditions must I meet to keep my scholarship?",
+      "Scholarship continuation and renewal criteria",
+      "Will I lose my fee waiver if I get a backlog?"
+    ],
+    "tags": [
+      "renewal",
+      "continue",
+      "conditions",
+      "backlog",
+      "cgpa"
+    ]
+  },
+  {
+    "id": "SCH007",
+    "category": "Scholarships",
+    "question": "Are there scholarships for sports achievers and cultural talent?",
+    "answer": "Yes. Students who have represented the state or country in recognized sports, athletics, or national-level cultural competitions may receive 15% to 50% tuition waivers upon verification by the Sports & Cultural Committee.",
+    "paraphrases": [
+      "Do athletes get fee concessions?",
+      "Sports quota scholarships and awards",
+      "Financial support for national-level players"
+    ],
+    "tags": [
+      "sports",
+      "cultural",
+      "athlete",
+      "waiver"
+    ]
+  },
+  {
+    "id": "SCH008",
+    "category": "Scholarships",
+    "question": "What documents are needed for scholarship verification?",
+    "answer": "Required documents include your previous academic mark sheets, valid family income certificate, caste/community certificate (if applicable), Aadhaar card, bank passbook front page linked to Aadhaar (DBT enabled), current semester fee receipt, and bonafide certificate.",
+    "paraphrases": [
+      "Checklist of certificates for scholarship application",
+      "Which bank and income proofs are needed for scholarships?",
+      "Documents required by the Scholarship Cell"
+    ],
+    "tags": [
+      "documents",
+      "income certificate",
+      "bank",
+      "dbt",
+      "aadhaar"
+    ]
+  },
+  {
+    "id": "SCH009",
+    "category": "Scholarships",
+    "question": "Does the college assist with education loan documentation?",
+    "answer": "Yes. The Accounts & Scholarship Cell issues fee-structure letters, bonafide certificates, and NAAC/AICTE accreditation copies within 2 working days to help students process education loans from SBI, Canara Bank, HDFC, and other nationalized banks.",
+    "paraphrases": [
+      "Can I get a bank loan letter from the college?",
+      "How to apply for a student education loan?",
+      "Does the college tie up with banks for student loans?"
+    ],
+    "tags": [
+      "loan",
+      "education loan",
+      "bank",
+      "sbi",
+      "fee letter"
+    ]
+  },
+  {
+    "id": "SCH010",
+    "category": "Scholarships",
+    "question": "Can I hold two scholarships at the same time?",
+    "answer": "Students may generally receive only one major government tuition scholarship at a time (e.g., either NSP or State Post-Matric). However, external private merit prizes or book/laptop stipends may be combined after notifying the Scholarship Cell.",
+    "paraphrases": [
+      "Am I allowed to combine multiple scholarships?",
+      "Can I get both college merit waiver and government aid?",
+      "Rules on holding more than one financial aid scheme"
+    ],
+    "tags": [
+      "multiple",
+      "combine",
+      "two scholarships",
+      "policy"
+    ]
+  },
+  {
+    "id": "SCH011",
+    "category": "Scholarships",
+    "question": "How and when is the approved scholarship amount disbursed?",
+    "answer": "Government scholarships are credited directly to the student's Aadhaar-linked bank account via DBT (typically 2–4 months after final approval). Institutional fee waivers are adjusted directly against the next semester's tuition invoice.",
+    "paraphrases": [
+      "When will scholarship money come to my bank account?",
+      "How is the tuition waiver credited?",
+      "Scholarship payout timeline and DBT status"
+    ],
+    "tags": [
+      "disbursement",
+      "payout",
+      "dbt",
+      "bank account",
+      "when"
+    ]
+  },
+  {
+    "id": "SCH012",
+    "category": "Scholarships",
+    "question": "Who should I contact for scholarship status or discrepancies?",
+    "answer": "Visit the Scholarship Cell in Room 108 (Admin Block) between 10:00 AM and 4:00 PM (Mon–Fri), or email scholarships@college.edu.in with your USN, application ID, and registered mobile number.",
+    "paraphrases": [
+      "Scholarship office email and location",
+      "My scholarship is stuck, who do I talk to?",
+      "Contact details for financial aid queries"
+    ],
+    "tags": [
+      "contact",
+      "status",
+      "email",
+      "office",
+      "stuck"
+    ]
+  },
+  {
+    "id": "EXM001",
+    "category": "Examinations",
+    "question": "How is the internal and external examination weightage divided?",
+    "answer": "Each theory course carries 100 marks split into 40 marks for Continuous Internal Evaluation (CIE: two mid-term tests, quizzes, and assignments) and 60 marks for the Semester-End Examination (SEE). Lab courses follow a 50:50 CIE to SEE split.",
+    "paraphrases": [
+      "What is the marks split between internals and finals?",
+      "How many marks are mid-sem and end-sem exams?",
+      "CIE and SEE weightage pattern",
+      "How are students evaluated during examinations?"
+    ],
+    "tags": [
+      "weightage",
+      "cie",
+      "see",
+      "internal",
+      "external",
+      "marks"
+    ]
+  },
+  {
+    "id": "EXM002",
+    "category": "Examinations",
+    "question": "What is the minimum passing mark for semester exams?",
+    "answer": "Students must score at least 40% in the Continuous Internal Evaluation (16/40), at least 35% in the Semester-End Exam (21/60), and a combined aggregate of 40% (40/100) to pass a theory course.",
+    "paraphrases": [
+      "How many marks do I need to pass a subject?",
+      "Pass criteria for theory and internal exams",
+      "What is the minimum score to clear end-sem?"
+    ],
+    "tags": [
+      "passing marks",
+      "pass criteria",
+      "minimum score",
+      "40%"
+    ]
+  },
+  {
+    "id": "EXM003",
+    "category": "Examinations",
+    "question": "How do I download my exam hall ticket or admit card?",
+    "answer": "Hall tickets are released on the Student Portal 5 to 7 days before exams begin. Ensure you have cleared tuition dues, registered for the exams, and met the 75% attendance requirement, then download and print the PDF with your photo.",
+    "paraphrases": [
+      "Where can I get my admit card for semester exams?",
+      "Hall ticket release date and download steps",
+      "I cannot download my exam permit"
+    ],
+    "tags": [
+      "hall ticket",
+      "admit card",
+      "download",
+      "exam permit"
+    ]
+  },
+  {
+    "id": "EXM004",
+    "category": "Examinations",
+    "question": "What is the procedure to apply for revaluation or photocopy of answer scripts?",
+    "answer": "Within 7 days of result declaration, apply online under 'Exam Services' on the portal. Photocopy of an answer script costs INR 300 per subject, and revaluation costs INR 500 per subject. Revised results are typically declared within 3–4 weeks.",
+    "paraphrases": [
+      "How can I request rechecking of my exam paper?",
+      "Fee and deadline for paper revaluation",
+      "Can I view my corrected answer booklet?"
+    ],
+    "tags": [
+      "revaluation",
+      "rechecking",
+      "photocopy",
+      "answer script",
+      "marks"
+    ]
+  },
+  {
+    "id": "EXM005",
+    "category": "Examinations",
+    "question": "How do I register for backlog or supplementary exams?",
+    "answer": "Supplementary exam registration opens 10 days after regular results are published. Log in to the Exam Portal, select the failed subject codes, and pay INR 400 per paper (plus late fee if past the deadline) to receive an updated hall ticket.",
+    "paraphrases": [
+      "When can I rewrite a failed subject?",
+      "Arrear or backlog exam form and fees",
+      "Process to clear failed papers in supplementary"
+    ],
+    "tags": [
+      "backlog",
+      "supplementary",
+      "arrear",
+      "reappear",
+      "failed"
+    ]
+  },
+  {
+    "id": "EXM006",
+    "category": "Examinations",
+    "question": "Where and when are semester exam results declared?",
+    "answer": "Semester results are usually published within 3 to 4 weeks after the last examination on the official Exam Results Portal using your University Seat Number (USN) and date of birth.",
+    "paraphrases": [
+      "How do I check my exam grades online?",
+      "When will semester results be announced?",
+      "Link to view marks card using USN"
+    ],
+    "tags": [
+      "results",
+      "grades",
+      "usn",
+      "announcement",
+      "marks card"
+    ]
+  },
+  {
+    "id": "EXM007",
+    "category": "Examinations",
+    "question": "Where can I find the exam timetable and seating arrangement?",
+    "answer": "Final exam timetables are posted on the Student Portal and department noticeboards at least 3 weeks in advance. Hall-wise seating charts are published on the Exam Cell portal and lobby display screens 2 hours before each session.",
+    "paraphrases": [
+      "Where is the semester exam date sheet?",
+      "How do I know which room my exam is in?",
+      "Seating plan and timetable lookup"
+    ],
+    "tags": [
+      "timetable",
+      "date sheet",
+      "seating",
+      "exam room"
+    ]
+  },
+  {
+    "id": "EXM008",
+    "category": "Examinations",
+    "question": "What happens if I miss an internal test due to illness?",
+    "answer": "If you miss a mid-term test due to a documented medical emergency or authorized university representation, submit proof to your HoD within 3 working days. Eligible students are allowed one re-test (improvement/makeup) before the end of the semester.",
+    "paraphrases": [
+      "Is there a makeup test for missed internals?",
+      "What if I was sick during mid-sem exam?",
+      "Re-test rules for medical absence"
+    ],
+    "tags": [
+      "makeup",
+      "retest",
+      "missed exam",
+      "illness",
+      "medical"
+    ]
+  },
+  {
+    "id": "EXM009",
+    "category": "Examinations",
+    "question": "What items are prohibited inside the examination hall?",
+    "answer": "Mobile phones, smartwatches, earbuds, programmable calculators, written notes, and unauthorized chits are strictly prohibited. Only non-programmable scientific calculators, transparent pouches, water bottles, college ID cards, and hall tickets are allowed.",
+    "paraphrases": [
+      "Can I bring a scientific calculator or smartwatch to the exam?",
+      "Exam hall rules and banned items",
+      "What is allowed inside the test room?"
+    ],
+    "tags": [
+      "prohibited",
+      "calculator",
+      "smartwatch",
+      "rules",
+      "cheating"
+    ]
+  },
+  {
+    "id": "EXM010",
+    "category": "Examinations",
+    "question": "What are the penalties for exam malpractice or cheating?",
+    "answer": "Caught malpractice results in confiscation of the answer script and referral to the Examination Disciplinary Committee. Depending on severity, penalties range from cancellation of that paper to debarment from all exams for one or two semesters.",
+    "paraphrases": [
+      "What happens if someone is caught copying in an exam?",
+      "Disciplinary action for cheating or unfair means",
+      "Malpractice policy during semester tests"
+    ],
+    "tags": [
+      "malpractice",
+      "cheating",
+      "penalty",
+      "copying",
+      "disciplinary"
+    ]
+  },
+  {
+    "id": "EXM011",
+    "category": "Examinations",
+    "question": "How do I get a duplicate marks card or provisional degree certificate?",
+    "answer": "For a duplicate marks card, submit an online request to the Controller of Examinations with an affidavit, ID proof, and INR 500 fee (issued in 10 working days). Provisional Degree Certificates (PDC) are issued automatically after final-semester clearance.",
+    "paraphrases": [
+      "I lost my semester marksheet, how do I get a replacement?",
+      "How to apply for provisional degree certificate?",
+      "Duplicate grade sheet procedure"
+    ],
+    "tags": [
+      "duplicate",
+      "marksheet",
+      "pdc",
+      "provisional degree",
+      "lost"
+    ]
+  },
+  {
+    "id": "EXM012",
+    "category": "Examinations",
+    "question": "How can I contact the Controller of Examinations office?",
+    "answer": "The Examination Section (Controller of Examinations) is located in Admin Block, First Floor (Room 201). Email coe@college.edu.in or call +91-80-4000-3355 between 10:00 AM and 4:30 PM on working days.",
+    "paraphrases": [
+      "Exam cell phone number and email address",
+      "Where is the Controller of Examinations located?",
+      "How to report a wrong grade on my marksheet?"
+    ],
+    "tags": [
+      "coe",
+      "exam cell",
+      "contact",
+      "email",
+      "phone"
+    ]
+  },
+  {
+    "id": "FAC001",
+    "category": "Campus Facilities",
+    "question": "What are the central library timings and borrowing rules?",
+    "answer": "The Central Library is open 8:00 AM to 9:00 PM on weekdays and 9:00 AM to 5:00 PM on Saturdays (extended to 11:00 PM during semester exams). UG students can borrow up to 4 books for 14 days, renewable once if not reserved; overdue fines are INR 2 per day.",
+    "paraphrases": [
+      "When does the library open and close?",
+      "How many books can I borrow and for how long?",
+      "Library late return fine and study room hours",
+      "Is there a library available on campus?"
+    ],
+    "tags": [
+      "library",
+      "timings",
+      "books",
+      "borrow",
+      "fine",
+      "hours"
+    ]
+  },
+  {
+    "id": "FAC002",
+    "category": "Campus Facilities",
+    "question": "Are hostel accommodations available and what are the hostel fees?",
+    "answer": "Yes. Separate boys' and girls' hostels on campus offer double- and triple-sharing rooms with Wi-Fi, laundry, study halls, hot water, and 24/7 security. Annual hostel and mess charges are INR 85,000 for triple-sharing and INR 1,05,000 for double-sharing.",
+    "paraphrases": [
+      "Does the college have on-campus hostels and how much do they cost?",
+      "Girls and boys hostel fee structure",
+      "Room sharing options and dorm facilities",
+      "What are hostel charges?",
+      "How much does accommodation cost?",
+      "What is the hostel fee?",
+      "Is accommodation available for students?"
+    ],
+    "tags": [
+      "hostel",
+      "dorm",
+      "accommodation",
+      "fees",
+      "rooms",
+      "mess"
+    ]
+  },
+  {
+    "id": "FAC003",
+    "category": "Campus Facilities",
+    "question": "How do I connect to the campus Wi-Fi network?",
+    "answer": "Connect to the 'Campus-WiFi' SSID and log in using your institutional email ID and portal password. High-speed fiber Wi-Fi covers all academic blocks, labs, library, and hostels; contact IT Helpdesk (Room B-101 or ithelp@college.edu.in) for password resets.",
+    "paraphrases": [
+      "WiFi login credentials and troubleshooting",
+      "Is free internet available in hostels and classrooms?",
+      "How to get access to college wireless network?",
+      "Is internet connectivity available inside the college?"
+    ],
+    "tags": [
+      "wifi",
+      "internet",
+      "network",
+      "login",
+      "password",
+      "it helpdesk"
+    ]
+  },
+  {
+    "id": "FAC004",
+    "category": "Campus Facilities",
+    "question": "Is college bus transportation available from the city?",
+    "answer": "Yes. The college operates 28 GPS-tracked bus routes covering major residential areas across the city. Bus passes cost INR 18,000 to INR 26,000 per year depending on route distance and can be applied for at the Transport Desk.",
+    "paraphrases": [
+      "How do I apply for a college bus pass?",
+      "Are shuttle buses available for day scholars?",
+      "Bus routes and transport fees",
+      "Is transportation provided for students?",
+      "Is transportation facility available on campus?"
+    ],
+    "tags": [
+      "bus",
+      "transport",
+      "shuttle",
+      "pass",
+      "routes",
+      "commute"
+    ]
+  },
+  {
+    "id": "FAC005",
+    "category": "Campus Facilities",
+    "question": "What food and canteen options are available on campus?",
+    "answer": "The campus has a main multi-cuisine cafeteria serving affordable breakfast, lunch, and snacks (7:30 AM – 7:00 PM), two coffee/juice kiosks, and dedicated hostel messes offering nutritious vegetarian and non-vegetarian meal plans.",
+    "paraphrases": [
+      "Where can I eat lunch on campus?",
+      "Food court timings and hostel mess menu",
+      "Are vegetarian and non-veg meals served in the canteen?",
+      "What time does the canteen open and close?"
+    ],
+    "tags": [
+      "canteen",
+      "cafeteria",
+      "food",
+      "mess",
+      "meals",
+      "breakfast"
+    ]
+  },
+  {
+    "id": "FAC006",
+    "category": "Campus Facilities",
+    "question": "What sports, gym, and recreation facilities exist on campus?",
+    "answer": "Facilities include a cricket/football ground, basketball and volleyball courts, indoor badminton and table tennis arena, a chess room, and a well-equipped gymnasium open 6:00 AM – 9:00 AM and 4:00 PM – 8:00 PM for registered students.",
+    "paraphrases": [
+      "Is there a gym and playground on campus?",
+      "What indoor and outdoor games are available?",
+      "Fitness center timings for students",
+      "What time does the gym open and close?",
+      "What recreational activities can students participate in?"
+    ],
+    "tags": [
+      "sports",
+      "gym",
+      "football",
+      "basketball",
+      "badminton",
+      "fitness"
+    ]
+  },
+  {
+    "id": "FAC007",
+    "category": "Campus Facilities",
+    "question": "What medical and health center services are available?",
+    "answer": "The on-campus Health Center (near Gate 2) is staffed with a qualified doctor and nurse from 9:00 AM to 6:00 PM and provides free first aid, basic medications, and emergency care. A 24/7 ambulance is stationed on campus with tie-ups to the nearest multi-specialty hospital.",
+    "paraphrases": [
+      "Where is the college clinic or infirmary?",
+      "Is there an ambulance or doctor on campus?",
+      "Medical emergency facilities for students"
+    ],
+    "tags": [
+      "medical",
+      "health center",
+      "clinic",
+      "doctor",
+      "ambulance",
+      "emergency"
+    ]
+  },
+  {
+    "id": "FAC008",
+    "category": "Campus Facilities",
+    "question": "What computer labs and research equipment are available?",
+    "answer": "The campus houses 14 modern computer labs with 800+ systems, dedicated AI/GPU compute nodes, IoT & Robotics labs, Cloud Sandbox environments, CAD/CAM labs, and a 3D printing Makerspace accessible during college hours and extended project hours with faculty permission.",
+    "paraphrases": [
+      "Do you have GPU servers and AI labs?",
+      "What hardware and lab facilities can students use?",
+      "Makerspace and robotics lab access"
+    ],
+    "tags": [
+      "labs",
+      "computer lab",
+      "gpu",
+      "ai",
+      "robotics",
+      "makerspace"
+    ]
+  },
+  {
+    "id": "FAC009",
+    "category": "Campus Facilities",
+    "question": "How do I replace a lost student ID card?",
+    "answer": "Report the lost card immediately to the Campus Security Desk, submit an online replacement form on the Student Portal, and pay INR 150 at the Accounts Counter. A duplicate smart ID card is issued within 3 working days.",
+    "paraphrases": [
+      "I lost my college identity card, what should I do?",
+      "How to get a duplicate ID card?",
+      "Fee for reissuing a damaged student card"
+    ],
+    "tags": [
+      "id card",
+      "lost",
+      "duplicate",
+      "replace",
+      "security"
+    ]
+  },
+  {
+    "id": "FAC010",
+    "category": "Campus Facilities",
+    "question": "What student clubs, fests, and extracurricular activities are offered?",
+    "answer": "There are 20+ active student clubs including the Coding & AI Society, Robotics Club, Literary & Debate Guild, Music & Dance Club, Photography Society, NSS, and Entrepreneurship Cell. The college hosts an annual techno-cultural fest every March.",
+    "paraphrases": [
+      "Are there coding clubs or cultural societies?",
+      "Tell me about campus life and annual fests.",
+      "How can I join student clubs?"
+    ],
+    "tags": [
+      "clubs",
+      "fest",
+      "activities",
+      "coding club",
+      "robotics",
+      "nss"
+    ]
+  },
+  {
+    "id": "FAC011",
+    "category": "Campus Facilities",
+    "question": "Is parking available for student bikes and cars?",
+    "answer": "Yes. Designated covered two-wheeler and limited four-wheeler parking zones are located near Gate 1 and Gate 3. Students must register their vehicle with Security for a free semester parking sticker; helmets are mandatory on campus.",
+    "paraphrases": [
+      "Can I park my scooter or car inside the college?",
+      "Where is the student parking lot and do I need a pass?",
+      "Bike parking rules on campus"
+    ],
+    "tags": [
+      "parking",
+      "bike",
+      "car",
+      "two-wheeler",
+      "sticker",
+      "vehicle"
+    ]
+  },
+  {
+    "id": "FAC012",
+    "category": "Campus Facilities",
+    "question": "What safety, anti-ragging, and counseling support exists on campus?",
+    "answer": "The campus enforces a strict zero-tolerance anti-ragging policy with 24/7 CCTV surveillance, security patrols, an Internal Complaints Committee (ICC), and a free, confidential Student Psychological Counselor available Mon–Fri (10:00 AM – 4:00 PM) in Block D-205.",
+    "paraphrases": [
+      "Is there a mental health counselor on campus?",
+      "How do I report ragging or safety concerns?",
+      "Campus security and student well-being support",
+      "Where can I get confidential counseling or therapy for stress?"
+    ],
+    "tags": [
+      "safety",
+      "anti-ragging",
+      "counselor",
+      "mental health",
+      "cctv",
+      "icc"
+    ]
+  },
+  {
+    "id": "ADM013",
+    "category": "Admissions",
+    "question": "what are the available courses",
+    "answer": "Bachelor's Degrees (typically 3–4 years)\n\nBA (Arts), BSc (Science), BCom (Commerce), BBA (Business Administration), BE/BTech (Engineering), MBBS (Medicine & Surgery), LLB (Law), BFA (Fine Arts), BPharm (Pharmacy), BN (Nursing) ⁠\nMaster's Degrees (typically 1–2 years)\n\nMA, MSc, MCom, MBA, MCA (Computer Applications), ME/MTech (Engineering), LLM (Law), MD (Medicine), MFA (Fine Arts) ⁠\nDoctoral & Professional Degrees\n\nPhD, DM, MDS (Dental Surgery), PharmD (Doctor of Pharmacy) ⁠",
+    "paraphrases": [],
+    "tags": []
+  },
+  {
+    "id": "CAM001",
+    "category": "Campus Facilities",
+    "question": "are there ev charging stations nearby college?",
+    "answer": "No there are nothing like that",
+    "paraphrases": [],
+    "tags": []
+  },
+  {
+    "id": "CAM002",
+    "category": "Campus Facilities",
+    "question": "are there ev charging stations nearby college?",
+    "answer": "NO ther are nithng like that",
+    "paraphrases": [],
+    "tags": []
+  },
+  {
+    "id": "ADM014",
+    "category": "Admissions",
+    "question": "are there ev charging stations nearby college?",
+    "answer": "no therre are no charging station",
+    "paraphrases": [],
+    "tags": []
+  }
+]
