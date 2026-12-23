@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intelligent College Helpdesk Assistant</title>
+  <style>
+    :root {
+      --bg: #f5f7fb; --surface: #ffffff; --surface-2: #f1f4f9;
+      --ink: #0f172a; --ink-2: #334155; --muted: #64748b;
+      --border: #e2e8f0; --primary: #2563eb; --primary-soft: #eff6ff;
+      --green: #059669; --green-soft: #ecfdf5;
+      --amber: #d97706; --amber-soft: #fffbeb;
+      --red: #dc2626; --red-soft: #fef2f2;
+      --violet: #7c3aed; --violet-soft: #f5f3ff;
+      --radius: 14px;
+    }
+    [data-theme="dark"] {
+      --bg: #0b1120; --surface: #111827; --surface-2: #1e293b;
+      --ink: #f1f5f9; --ink-2: #cbd5e1; --muted: #94a3b8;
+      --border: #263244; --primary: #3b82f6; --primary-soft: #172554;
+      --green: #34d399; --green-soft: #064e3b;
+      --amber: #fbbf24; --amber-soft: #451a03;
+      --red: #f87171; --red-soft: #450a0a;
+      --violet: #a78bfa; --violet-soft: #2e1065;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); height: 100vh; display: flex; flex-direction: column; }
+
+    /* Top Header */
+    header {
+      background: var(--surface); border-bottom: 1px solid var(--border);
+      padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .logo {
+      width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center;
+      background: linear-gradient(135deg, #2563eb, #7c3aed); color: #fff; font-weight: 800; font-size: 16px;
+    }
+    .brand h1 { font-size: 16px; font-weight: 700; line-height: 1.2; }
+    .brand small { font-size: 11.5px; color: var(--muted); }
+    nav { display: flex; gap: 4px; background: var(--surface-2); padding: 4px; border-radius: 10px; }
+    .tab {
+      border: 0; background: transparent; color: var(--ink-2); font-size: 13px; font-weight: 600;
+      padding: 7px 14px; border-radius: 7px; cursor: pointer; transition: 0.15s;
+    }
+    .tab.active { background: var(--surface); color: var(--primary); box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+    .icon-btn {
+      border: 1px solid var(--border); background: var(--surface); color: var(--ink-2);
+      border-radius: 8px; padding: 6px 10px; cursor: pointer; font-size: 13px;
+    }
+    .icon-btn:hover { border-color: var(--primary); color: var(--primary); }
+
+    /* Main Layout */
+    main { flex: 1; overflow: hidden; display: flex; flex-direction: column; }
+    .view { display: none; flex: 1; overflow-y: auto; }
+    .view.active { display: flex; flex-direction: column; }
+    .container { width: 100%; max-width: 980px; margin: 0 auto; padding: 20px; }
+
+    /* Chat View */
+    #view-chat.active { overflow: hidden; }
+    .messages { flex: 1; overflow-y: auto; padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+    .messages-inner { width: 100%; max-width: 820px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+    .welcome { text-align: center; padding: 36px 12px 16px; }
+    .welcome h2 { font-size: 24px; margin-bottom: 8px; }
+    .welcome p { color: var(--muted); font-size: 14.5px; margin-bottom: 22px; }
+    .examples { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; text-align: left; }
+    .example {
+      border: 1px solid var(--border); background: var(--surface); border-radius: 12px;
+      padding: 12px 14px; cursor: pointer; transition: 0.15s; color: var(--ink-2); font-size: 13px;
+    }
+    .example:hover { border-color: var(--primary); background: var(--primary-soft); }
+    .example strong { display: block; font-size: 11px; color: var(--primary); text-transform: uppercase; margin-bottom: 3px; }
+
+    .row { display: flex; gap: 10px; align-items: flex-start; }
+    .row.user { justify-content: flex-end; }
+    .avatar {
+      width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center;
+      font-size: 12px; font-weight: 700; flex-shrink: 0;
+    }
+    .avatar.bot { background: linear-gradient(135deg, #2563eb, #7c3aed); color: #fff; }
+    .avatar.user { background: var(--surface-2); color: var(--ink-2); border: 1px solid var(--border); }
+    .bubble {
+      max-width: 84%; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 12px 16px; font-size: 14px; line-height: 1.55;
+    }
+    .row.user .bubble { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .bubble.fallback { border-left: 3px solid var(--red); }
+    .bubble.ambiguous { border-left: 3px solid var(--amber); }
+
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+    .badge { font-size: 11px; font-weight: 600; padding: 2px 9px; border-radius: 999px; }
+    .b-blue { background: var(--primary-soft); color: var(--primary); }
+    .b-green { background: var(--green-soft); color: var(--green); }
+    .b-amber { background: var(--amber-soft); color: var(--amber); }
+    .b-red { background: var(--red-soft); color: var(--red); }
+    .b-violet { background: var(--violet-soft); color: var(--violet); }
+
+    .meter {
+      margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--border);
+      display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--muted); flex-wrap: wrap;
+    }
+    .bar-track { width: 100px; height: 6px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 999px; }
+    .top-list { margin-top: 10px; display: flex; flex-direction: column; gap: 6px; }
+    .top-title { font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--muted); letter-spacing: 0.04em; }
+    .top-item {
+      border: 1px solid var(--border); background: var(--surface-2); color: var(--ink);
+      border-radius: 9px; padding: 7px 11px; font-size: 12.5px; text-align: left;
+      display: flex; justify-content: space-between; align-items: center; gap: 10px; cursor: pointer;
+    }
+    .top-item:hover { border-color: var(--primary); background: var(--primary-soft); }
+
+    .composer-wrap { background: var(--surface); border-top: 1px solid var(--border); padding: 12px 20px 16px; }
+    .composer {
+      max-width: 820px; margin: 0 auto; display: flex; gap: 8px; align-items: center;
+      border: 1px solid var(--border); background: var(--bg); border-radius: 14px; padding: 6px 8px 6px 14px;
+    }
+    .composer:focus-within { border-color: var(--primary); background: var(--surface); box-shadow: 0 0 0 3px var(--primary-soft); }
+    .composer input { flex: 1; border: 0; background: transparent; color: var(--ink); font-size: 14.5px; outline: none; padding: 6px 0; }
+    .send-btn {
+      border: 0; background: linear-gradient(135deg, #2563eb, #7c3aed); color: #fff;
+      font-weight: 600; font-size: 13px; padding: 9px 16px; border-radius: 10px; cursor: pointer;
+    }
+    .note { max-width: 820px; margin: 7px auto 0; text-align: center; font-size: 11.5px; color: var(--muted); }
+
+    /* Cards, Forms & Tables */
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px; margin-bottom: 16px; }
+    .card h3 { font-size: 15px; margin-bottom: 10px; }
+    .eval-header { margin-bottom: 18px; }
+    .eval-header h2 { font-size: 22px; font-weight: 700; margin-bottom: 4px; }
+    .eval-header p { font-size: 13.5px; color: var(--muted); line-height: 1.5; }
+    .eval-sub { font-size: 13px; color: var(--muted); margin: -4px 0 12px; line-height: 1.5; }
+    .kpis-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 16px; }
+    .kpi .sub { font-size: 11px; color: var(--muted); margin-top: 2px; }
+    .dist-row { display: grid; grid-template-columns: 140px 1fr 72px; align-items: center; gap: 12px; margin-bottom: 9px; font-size: 13px; }
+    .dist-track { height: 12px; background: var(--surface-2); border-radius: 999px; overflow: hidden; border: 1px solid var(--border); }
+    .dist-fill { height: 100%; background: var(--primary); border-radius: 999px; }
+    .dist-fill.alt { background: var(--ink-2); opacity: 0.65; }
+    .chart-legend { display: flex; gap: 16px; font-size: 12px; color: var(--muted); margin-bottom: 10px; }
+    .chart-legend span { display: inline-flex; align-items: center; gap: 6px; }
+    .swatch { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+    .grp-row { display: grid; grid-template-columns: 135px 1fr; align-items: center; gap: 12px; margin-bottom: 12px; }
+    .grp-bars { display: flex; flex-direction: column; gap: 4px; }
+    .grp-bar-line { display: flex; align-items: center; gap: 8px; font-size: 11.5px; color: var(--muted); }
+    .grp-bar-track { flex: 1; height: 10px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
+    .err-ans { max-width: 240px; font-size: 12px; color: var(--ink-2); line-height: 1.4; }
+    .summary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .summary-box { background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; font-size: 13px; line-height: 1.5; }
+    .summary-box strong { display: block; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 4px; }
+    .summary-list { padding-left: 18px; font-size: 13px; color: var(--ink-2); line-height: 1.65; margin-top: 8px; }
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .kpi { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px; }
+    .kpi .label { font-size: 11.5px; color: var(--muted); font-weight: 600; }
+    .kpi .val { font-size: 24px; font-weight: 800; margin-top: 4px; color: var(--primary); }
+    .toolbar { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+    input[type="text"], input[type="number"], select, textarea {
+      border: 1px solid var(--border); background: var(--bg); color: var(--ink);
+      border-radius: 9px; padding: 8px 11px; font-size: 13.5px; font-family: inherit;
+    }
+    .btn {
+      border: 1px solid var(--border); background: var(--surface); color: var(--ink);
+      border-radius: 9px; padding: 8px 13px; font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .btn-danger { color: var(--red); border-color: var(--border); }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+    .field { display: flex; flex-direction: column; gap: 5px; margin-bottom: 10px; }
+    .field label { font-size: 12px; font-weight: 600; color: var(--ink-2); }
+    .toast {
+      position: fixed; bottom: 18px; right: 18px; background: var(--ink); color: var(--surface);
+      padding: 10px 15px; border-radius: 10px; font-size: 13px; font-weight: 500;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.2); display: none; z-index: 99;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">H</div>
+      <div>
+        <h1>Intelligent College Helpdesk Assistant</h1>
+        <small id="subtitle">TF-IDF + Cosine Similarity &middot; Offline &amp; Verified KB</small>
+      </div>
+    </div>
+    <nav>
+      <button class="tab active" data-tab="chat">Ask Assistant</button>
+      <button class="tab" data-tab="kb">Knowledge Base</button>
+      <button class="tab" data-tab="eval">Evaluation</button>
+      <button class="tab" data-tab="settings">Settings</button>
+    </nav>
+    <div style="display:flex;gap:6px;">
+      <button class="icon-btn" id="btn-clear" title="Clear chat">Clear Chat</button>
+      <button class="icon-btn" id="btn-theme" title="Toggle theme">Dark</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. CHAT VIEW -->
+    <section id="view-chat" class="view active">
+      <div class="messages" id="messages">
+        <div class="messages-inner" id="messages-inner"></div>
+      </div>
+      <div class="composer-wrap">
+        <form class="composer" id="chat-form">
+          <input type="text" id="chat-input" placeholder="Ask about admissions, courses, fees, placements, exams, or hostel..." autocomplete="off" maxlength="500" />
+          <button type="submit" class="send-btn">Send</button>
+        </form>
+        <div class="note">Powered by TF-IDF &amp; Cosine Similarity using verified college FAQs. Press Enter to send.</div>
+      </div>
+    </section>
+
+    <!-- 2. KNOWLEDGE BASE VIEW -->
+    <section id="view-kb" class="view">
+      <div class="container">
+        <div class="card">
+          <h3>Add New FAQ (No Code Changes Required)</h3>
+          <form id="kb-add-form">
+            <div class="grid-2">
+              <div class="field">
+                <label>Category</label>
+                <select id="kb-cat" required>
+                  <option>Admissions</option><option>Academics</option><option>Placements</option>
+                  <option>Scholarships</option><option>Examinations</option><option>Campus Facilities</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>Tags (comma-separated)</label>
+                <input type="text" id="kb-tags" placeholder="e.g., library, timing, books" />
+              </div>
+            </div>
+            <div class="field"><label>Question</label><input type="text" id="kb-q" required placeholder="e.g., Is there a bicycle repair station?" /></div>
+            <div class="field"><label>Answer</label><textarea id="kb-a" rows="2" required placeholder="Enter the verified official answer..."></textarea></div>
+            <button type="submit" class="btn btn-primary">+ Add FAQ &amp; Reindex</button>
+          </form>
+        </div>
+        <div class="card">
+          <div class="toolbar">
+            <input type="text" id="kb-search" placeholder="Search ID, question, or tags..." style="flex:1;min-width:180px;" />
+            <select id="kb-filter"><option value="all">All Categories</option></select>
+            <button class="btn" id="kb-reload">Reload Disk</button>
+            <a class="btn" href="/api/kb/export?format=json" style="text-decoration:none;">Export JSON</a>
+            <a class="btn" href="/api/kb/export?format=csv" style="text-decoration:none;">Export CSV</a>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>ID</th><th>Category</th><th>Question</th><th>Answer</th><th>Action</th></tr></thead>
+              <tbody id="kb-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EVALUATION VIEW -->
+    <section id="view-eval" class="view">
+      <div class="container" id="eval-content"></div>
+    </section>
+
+    <!-- 4. SETTINGS VIEW -->
+    <section id="view-settings" class="view">
+      <div class="container">
+        <div class="card">
+          <h3>TF-IDF Retrieval &amp; Threshold Settings</h3>
+          <p style="font-size:13px;color:var(--muted);margin-bottom:14px;">Changes are saved directly to <code>config.json</code> and persist across restarts.</p>
+          <form id="cfg-form" style="max-width:420px;">
+            <div class="field">
+              <label>Similarity Threshold (τ) — current: <strong id="cfg-tau-val">0.36</strong></label>
+              <input type="range" id="cfg-tau" min="0.15" max="0.70" step="0.01" />
+            </div>
+            <div class="field">
+              <label>Top-K Suggestions</label>
+              <input type="number" id="cfg-topk" min="1" max="10" />
+            </div>
+            <div class="field">
+              <label>Ambiguity Margin</label>
+              <input type="number" id="cfg-margin" min="0" max="0.30" step="0.01" />
+            </div>
+            <button type="submit" class="btn btn-primary">Save Settings</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const $ = (s) => document.querySelector(s);
+    const esc = (s) => String(s ?? "").replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
+    const fmtText = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\n/g, "<br>");
+
+    const EXAMPLES = [
+      ["Admissions", "I want to enquire about the admission process"],
+      ["Academics", "What is the minimum attendance requirement?"],
+      ["Placements", "Which companies recruit students?"],
+      ["Scholarships", "What scholarships are available?"],
+      ["Examinations", "How do I download my exam hall ticket?"],
+      ["Campus Facilities", "What are the facilities in this college?"],
+    ];
+
+    let messages = [];
+    let lastUserQuery = "";
+
+    function showToast(msg) {
+      const t = $("#toast");
+      t.textContent = msg;
+      t.style.display = "block";
+      clearTimeout(showToast._timer);
+      showToast._timer = setTimeout(() => (t.style.display = "none"), 2800);
+    }
+
+    // --- Tabs & Theme ---
+    document.querySelectorAll(".tab").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab").forEach((b) => b.classList.remove("active"));
+        document.querySelectorAll(".view").forEach((v) => v.classList.remove("active"));
+        btn.classList.add("active");
+        $(`#view-${btn.dataset.tab}`).classList.add("active");
+        if (btn.dataset.tab === "kb") loadKB();
+        if (btn.dataset.tab === "eval") loadEval();
+        if (btn.dataset.tab === "settings") loadConfig();
+      });
+    });
+
+    $("#btn-theme").addEventListener("click", () => {
+      const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+      document.documentElement.dataset.theme = next;
+      $("#btn-theme").textContent = next === "dark" ? "Light" : "Dark";
+    });
+
+    $("#btn-clear").addEventListener("click", () => {
+      messages = [];
+      lastUserQuery = "";
+      renderMessages();
+    });
+
+    // --- Chat ---
+    function renderMessages() {
+      const inner = $("#messages-inner");
+      if (!messages.length) {
+        inner.innerHTML = `
+          <div class="welcome">
+            <h2>Hi! How can I help you today?</h2>
+            <p>Ask me anything about college admissions, courses, fees, placements, scholarships, exams, or campus facilities.</p>
+            <div class="examples">
+              ${EXAMPLES.map(([cat, q]) => `<button type="button" class="example" data-q="${esc(q)}"><strong>${esc(cat)}</strong>${esc(q)}</button>`).join("")}
+            </div>
+          </div>`;
+        inner.querySelectorAll(".example").forEach((b) => b.addEventListener("click", () => sendMessage(b.dataset.q)));
+        return;
+      }
+
+      inner.innerHTML = messages.map((m) => {
+        if (m.role === "user") {
+          const shown = m.text.trim() ? esc(m.text) : "<em>(empty message)</em>";
+          return `<div class="row user"><div class="bubble">${shown}</div><div class="avatar user">ST</div></div>`;
+        }
+        const d = m.data;
+        const isChat = d.status === "chat";
+        const cls = d.is_fallback ? "fallback" : d.is_ambiguous ? "ambiguous" : "";
+        const statusBadge = isChat ? `<span class="badge b-blue">Chat</span>`
+          : d.is_fallback ? `<span class="badge b-red">${d.status === "empty" ? "Need Input" : "Unavailable"}</span>`
+          : d.is_ambiguous ? `<span class="badge b-amber">Clarify</span>`
+          : `<span class="badge b-green">Matched</span>`;
+        const catBadge = d.category ? `<span class="badge b-blue">${esc(d.category)}</span>` : "";
+        const corrBadge = (d.corrections && d.corrections.length)
+          ? `<span class="badge b-violet">Fixed: ${esc(d.corrections.map((c) => `${c.original}→${c.corrected}`).join(", "))}</span>`
+          : "";
+        const pct = Math.min(100, Math.round((d.similarity || 0) * 100));
+        const col = d.is_fallback ? "var(--red)" : d.is_ambiguous ? "var(--amber)" : "var(--green)";
+        const meter = isChat ? "" : `
+          <div class="meter">
+            <span>Cosine Similarity: <strong>${Number(d.similarity).toFixed(2)}</strong> / &tau;=${Number(d.threshold_used).toFixed(2)}</span>
+            <div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:${col}"></div></div>
+            <span>TF-IDF &middot; ${Number(d.latency_ms).toFixed(0)} ms</span>
+          </div>`;
+        const topHtml = (d.top_matches && d.top_matches.length) ? `
+          <div class="top-list">
+            <div class="top-title">${d.is_ambiguous ? "Pick one to continue" : `Top ${d.top_matches.length} Relevant FAQs`}</div>
+            ${d.top_matches.map((t) => `
+              <button type="button" class="top-item" data-q="${esc(t.question)}">
+                <span><strong>${t.rank}.</strong> ${esc(t.question)}</span>
+                <span style="color:var(--primary);font-weight:700;white-space:nowrap;">${Number(t.score).toFixed(2)}</span>
+              </button>`).join("")}
+          </div>` : "";
+        return `
+          <div class="row bot">
+            <div class="avatar bot">AI</div>
+            <div class="bubble ${cls}">
+              <div class="badges">${catBadge}${statusBadge}${corrBadge}</div>
+              <div>${fmtText(d.answer)}</div>
+              ${d.is_fallback && d.status !== "empty" && d.reason ? `<div style="margin-top:6px;font-size:11.5px;color:var(--muted)"><em>Reason: ${esc(d.reason)}</em></div>` : ""}
+              ${meter}${topHtml}
+            </div>
+          </div>`;
+      }).join("");
+
+      inner.querySelectorAll(".top-item").forEach((b) => b.addEventListener("click", () => sendMessage(b.dataset.q)));
+      $("#messages").scrollTop = $("#messages").scrollHeight;
+    }
+
+    async function sendMessage(raw) {
+      const input = $("#chat-input");
+      input.value = "";
+      messages.push({ role: "user", text: raw });
+      renderMessages();
+      try {
+        const history = messages.slice(-6).map((m) => ({
+          role: m.role,
+          text: m.role === "user" ? m.text : (m.data && m.data.answer ? m.data.answer : ""),
+        }));
+        const res = await fetch("/api/ask", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ query: raw, last_query: lastUserQuery || null, history }),
+        });
+        const data = await res.json();
+        const isCollegeFallback = data.status === "fallback" && /\b(?:m\.?tech|mba|b\.?tech|fee|fees|hostel|exam|admission|placement|scholarship|library|course|attendance)\b/i.test(raw);
+        if (data.status === "answered" || data.status === "ambiguous" || isCollegeFallback) lastUserQuery = raw;
+        messages.push({ role: "bot", data });
+      } catch (err) {
+        messages.push({ role: "bot", data: { status: "fallback", is_fallback: true, answer: `Could not reach server: ${err.message}`, similarity: 0, threshold_used: 0.36, latency_ms: 0, top_matches: [] } });
+      }
+      renderMessages();
+      input.focus();
+    }
+
+    $("#chat-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      sendMessage($("#chat-input").value); // Intentionally allows empty prompt!
+    });
+
+    // --- Knowledge Base ---
+    async function loadKB() {
+      const cat = $("#kb-filter").value;
+      const search = $("#kb-search").value.trim();
+      const params = new URLSearchParams();
+      if (cat && cat !== "all") params.set("category", cat);
+      if (search) params.set("search", search);
+      const data = await (await fetch(`/api/kb?${params}`)).json();
+
+      const sel = $("#kb-filter");
+      if (sel.options.length <= 1 && data.summary) {
+        Object.keys(data.summary.categories).forEach((c) => {
+          const o = document.createElement("option");
+          o.value = c; o.textContent = `${c} (${data.summary.categories[c]})`;
+          sel.appendChild(o);
+        });
+      }
+      $("#kb-tbody").innerHTML = data.entries.map((e) => `
+        <tr>
+          <td><code>${esc(e.id)}</code></td>
+          <td><span class="badge b-blue">${esc(e.category)}</span></td>
+          <td><strong>${esc(e.question)}</strong></td>
+          <td style="color:var(--ink-2);max-width:340px;">${esc(e.answer.slice(0, 130))}${e.answer.length > 130 ? "…" : ""}</td>
+          <td><button class="btn btn-danger" onclick="delKB('${esc(e.id)}')">Delete</button></td>
+        </tr>`).join("");
+    }
+
+    window.delKB = async (id) => {
+      if (!confirm(`Delete ${id}?`)) return;
+      await fetch(`/api/kb/${encodeURIComponent(id)}`, { method: "DELETE" });
+      showToast(`Deleted ${id}`);
+      loadKB();
+    };
+
+    $("#kb-add-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const body = {
+        category: $("#kb-cat").value,
+        question: $("#kb-q").value.trim(),
+        answer: $("#kb-a").value.trim(),
+        tags: $("#kb-tags").value.split(",").map((t) => t.trim()).filter(Boolean),
+      };
+      const res = await fetch("/api/kb/add", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+      if (!res.ok) return showToast("Failed to add FAQ");
+      const out = await res.json();
+      $("#kb-add-form").reset();
+      showToast(`Added ${out.entry.id} and reindexed!`);
+      loadKB();
+    });
+
+    $("#kb-filter").addEventListener("change", loadKB);
+    $("#kb-search").addEventListener("input", loadKB);
+    $("#kb-reload").addEventListener("click", async () => {
+      await fetch("/api/kb/reload", { method: "POST" });
+      showToast("Reloaded KB from disk");
+      loadKB();
+    });
+
+    // --- Evaluation ---
+    const TYPE_LABELS = {
+      direct: "Direct Questions",
+      paraphrase: "Paraphrased",
+      spelling_error: "Spelling Mistakes",
+      ambiguous: "Ambiguous",
+      out_of_scope: "Out-of-Scope",
+    };
+    const labelType = (t) => TYPE_LABELS[t] || t.replace(/_/g, " ");
+
+    let _evalCache = null;
+
+    function renderErrorRows(filterType) {
+      if (!_evalCache) return;
+      const errors = _evalCache.evaluation.errors;
+      const shown = filterType === "all" ? errors : errors.filter((e) => e.type === filterType);
+      const tbody = $("#err-tbody");
+      if (!tbody) return;
+      tbody.innerHTML = shown.map((e) => `
+        <tr>
+          <td><code>${esc(e.id)}</code></td>
+          <td><span class="badge b-blue">${esc(labelType(e.type))}</span></td>
+          <td style="min-width:170px;">${esc(e.query)}</td>
+          <td class="err-ans"><strong>${esc(e.expected_id || "Fallback")}</strong><br>${esc((e.expected_answer || "").slice(0, 110))}${(e.expected_answer || "").length > 110 ? "…" : ""}</td>
+          <td class="err-ans"><strong>${esc(e.predicted_id || e.status)}</strong><br>${esc((e.predicted_answer || "").slice(0, 110))}${(e.predicted_answer || "").length > 110 ? "…" : ""}</td>
+          <td>${Number(e.similarity).toFixed(3)}</td>
+          <td class="err-ans">${esc(e.reason || "—")}</td>
+        </tr>`).join("") || `<tr><td colspan="7" style="color:var(--muted);">No incorrect predictions for this query type.</td></tr>`;
+      const cnt = $("#err-count");
+      if (cnt) cnt.textContent = `Showing ${shown.length} of ${errors.length} incorrect predictions`;
+    }
+
+    async function loadEval() {
+      const box = $("#eval-content");
+      box.innerHTML = `<div class="card">Running offline TF-IDF evaluation on the separate test dataset (usually 2–4 seconds)…</div>`;
+      let data;
+      try {
+        const res = await fetch("/api/eval", { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        data = await res.json();
+      } catch (err) {
+        box.innerHTML = `<div class="card"><h3>Could not load evaluation</h3><p style="color:var(--muted);margin:8px 0;">${esc(err.message)} — make sure <code>python app.py</code> is running and try again.</p><button class="btn btn-primary" onclick="loadEval()">Retry</button></div>`;
+        return;
+      }
+      _evalCache = data;
+      const ev = data.evaluation;
+      const m = ev.metrics;
+      const c = ev.confusion || {};
+      const byTypeEntries = Object.entries(ev.by_type);
+      const maxTypeCount = Math.max(...byTypeEntries.map(([, s]) => s.count), 1);
+
+      const sortedByAcc = [...byTypeEntries].sort((a, b) => b[1].accuracy - a[1].accuracy);
+      const bestType = sortedByAcc[0];
+      const weakestType = sortedByAcc[sortedByAcc.length - 1];
+      const errTypes = ev.errors.map((e) => e.type);
+      const errCounts = {};
+      errTypes.forEach((t) => (errCounts[t] = (errCounts[t] || 0) + 1));
+      const topErrSummary = Object.entries(errCounts).map(([t, n]) => `${labelType(t)} (${n})`).join(", ") || "None";
+      const errFilterOptions = ["all", ...new Set(ev.errors.map((e) => e.type))];
+
+      box.innerHTML = `
+        <div class="eval-header">
+          <h2>Chatbot Performance Evaluation</h2>
+          <p>This dashboard measures how accurately the TF-IDF + cosine similarity chatbot retrieves answers from the college knowledge base using a separate, held-out test dataset of <strong>${ev.total_queries}</strong> student queries.</p>
+        </div>
+
+        <div class="kpis-grid">
+          <div class="kpi"><div class="label">Total Test Questions</div><div class="val">${ev.total_queries}</div><div class="sub">${c.in_scope_total ?? 0} in-scope · ${c.oos_total ?? 0} out-of-scope</div></div>
+          <div class="kpi"><div class="label">Correct Predictions</div><div class="val" style="color:var(--green);">${ev.correct_count ?? (ev.total_queries - ev.errors.length)}</div><div class="sub">Matched expected answer/fallback</div></div>
+          <div class="kpi"><div class="label">Incorrect Predictions</div><div class="val" style="color:var(--red);">${ev.incorrect_count ?? ev.errors.length}</div><div class="sub">Shown below in Error Analysis</div></div>
+          <div class="kpi"><div class="label">Overall Accuracy</div><div class="val" style="color:var(--primary);">${(m.overall_accuracy * 100).toFixed(1)}%</div><div class="sub">All ${ev.total_queries} test queries</div></div>
+          <div class="kpi"><div class="label">Top-1 Accuracy</div><div class="val">${(m.in_scope_top1_accuracy * 100).toFixed(1)}%</div><div class="sub">In-scope queries</div></div>
+          <div class="kpi"><div class="label">Top-3 Accuracy</div><div class="val">${(m.in_scope_top3_accuracy * 100).toFixed(1)}%</div><div class="sub">MRR: ${m.mrr.toFixed(3)}</div></div>
+          <div class="kpi"><div class="label">Fallback Performance</div><div class="val">${(m.oos_recall * 100).toFixed(1)}%</div><div class="sub">OOS F1: ${(m.oos_f1 * 100).toFixed(1)}%</div></div>
+        </div>
+
+        <div class="card">
+          <h3>Test Dataset Distribution</h3>
+          <p class="eval-sub">Total test questions: <strong>${ev.total_queries}</strong> (kept strictly separate from the knowledge base).</p>
+          ${byTypeEntries.map(([t, s]) => `
+            <div class="dist-row">
+              <div><strong>${esc(labelType(t))}</strong></div>
+              <div class="dist-track"><div class="dist-fill" style="width:${(s.count / maxTypeCount * 100).toFixed(1)}%;"></div></div>
+              <div style="text-align:right;color:var(--muted);">${s.count} (${(s.count / ev.total_queries * 100).toFixed(0)}%)</div>
+            </div>`).join("")}
+        </div>
+
+        <div class="card">
+          <h3>Performance by Query Type (τ = ${ev.threshold.toFixed(2)})</h3>
+          <div class="table-wrap" style="margin-bottom:16px;"><table>
+            <thead><tr><th>Query Type</th><th>Questions</th><th>Accuracy</th><th>Top-3 Accuracy</th><th>Avg Similarity</th></tr></thead>
+            <tbody>${byTypeEntries.map(([t, s]) => `<tr><td><strong>${esc(labelType(t))}</strong></td><td>${s.count}</td><td>${(s.accuracy*100).toFixed(1)}%</td><td>${(s.top3_accuracy*100).toFixed(1)}%</td><td>${s.avg_similarity.toFixed(3)}</td></tr>`).join("")}</tbody>
+          </table></div>
+          <div class="chart-legend">
+            <span><i class="swatch" style="background:var(--primary);"></i> Accuracy (%)</span>
+            <span><i class="swatch" style="background:var(--ink-2);opacity:0.65;"></i> Top-3 Accuracy (%)</span>
+          </div>
+          ${byTypeEntries.map(([t, s]) => `
+            <div class="grp-row">
+              <div style="font-size:13px;"><strong>${esc(labelType(t))}</strong></div>
+              <div class="grp-bars">
+                <div class="grp-bar-line"><div class="grp-bar-track"><div class="dist-fill" style="width:${(s.accuracy*100).toFixed(1)}%;"></div></div><span style="width:42px;text-align:right;">${(s.accuracy*100).toFixed(0)}%</span></div>
+                <div class="grp-bar-line"><div class="grp-bar-track"><div class="dist-fill alt" style="width:${(s.top3_accuracy*100).toFixed(1)}%;"></div></div><span style="width:42px;text-align:right;">${(s.top3_accuracy*100).toFixed(0)}%</span></div>
+              </div>
+            </div>`).join("")}
+        </div>
+
+        <div class="card">
+          <h3>Confidence &amp; Fallback Evaluation</h3>
+          <p class="eval-sub">Every query is scored with cosine similarity (<code>0.65 × word TF-IDF + 0.35 × char TF-IDF</code>). If the top score is below the configured threshold (<strong>τ = ${ev.threshold.toFixed(2)}</strong>), or fails a safety check, the chatbot returns a fallback message instead of guessing.</p>
+          <div class="kpis-grid">
+            <div class="kpi"><div class="label">Selected Threshold (τ)</div><div class="val" style="color:var(--primary);">${ev.threshold.toFixed(2)}</div></div>
+            <div class="kpi"><div class="label">Correctly Accepted</div><div class="val" style="color:var(--green);">${c.correctly_accepted ?? 0}</div><div class="sub">In-scope answered</div></div>
+            <div class="kpi"><div class="label">Correctly Rejected</div><div class="val" style="color:var(--green);">${c.correctly_rejected ?? 0}</div><div class="sub">Out-of-scope blocked</div></div>
+            <div class="kpi"><div class="label">False Acceptance (FAR)</div><div class="val">${(m.false_acceptance_rate * 100).toFixed(1)}%</div><div class="sub">${c.false_accepted ?? 0} OOS leaked</div></div>
+            <div class="kpi"><div class="label">False Rejection (FRR)</div><div class="val">${(m.false_rejection_rate * 100).toFixed(1)}%</div><div class="sub">${c.false_rejected ?? 0} valid blocked</div></div>
+          </div>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Threshold (τ)</th><th>Overall Accuracy</th><th>OOS F1-Score</th><th>FAR (OOS leaked)</th><th>FRR (Valid rejected)</th></tr></thead>
+            <tbody>${data.threshold_sweep.map((r) => `<tr${Math.abs(r.threshold - ev.threshold) < 0.025 ? ' style="background:var(--primary-soft);font-weight:700;"' : ""}><td>${r.threshold.toFixed(2)}</td><td>${(r.overall_accuracy*100).toFixed(1)}%</td><td>${(r.oos_f1*100).toFixed(1)}%</td><td>${(r.far*100).toFixed(1)}%</td><td>${(r.frr*100).toFixed(1)}%</td></tr>`).join("")}</tbody>
+          </table></div>
+        </div>
+
+        <div class="card">
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:10px;">
+            <div>
+              <h3 style="margin-bottom:2px;">Error Analysis</h3>
+              <div id="err-count" style="font-size:12px;color:var(--muted);"></div>
+            </div>
+            <select id="err-filter" style="padding:6px 10px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font-size:13px;">
+              ${errFilterOptions.map((t) => `<option value="${esc(t)}">${t === "all" ? "All Query Types" : esc(labelType(t))}</option>`).join("")}
+            </select>
+          </div>
+          <div class="table-wrap"><table>
+            <thead><tr><th>ID</th><th>Type</th><th>Student Question</th><th>Expected Answer</th><th>Predicted Answer</th><th>Similarity</th><th>Reason</th></tr></thead>
+            <tbody id="err-tbody"></tbody>
+          </table></div>
+        </div>
+
+        <div class="card">
+          <h3>Final Evaluation Summary</h3>
+          <div class="summary-grid">
+            <div class="summary-box"><strong>Overall Performance</strong>${(m.overall_accuracy * 100).toFixed(1)}% overall accuracy (${ev.correct_count ?? (ev.total_queries - ev.errors.length)} / ${ev.total_queries} correct) with ${(m.oos_recall * 100).toFixed(1)}% out-of-scope rejection and ${(m.false_acceptance_rate * 100).toFixed(1)}% FAR at τ = ${ev.threshold.toFixed(2)}.</div>
+            <div class="summary-box"><strong>Best-Performing Type</strong>${bestType ? `${labelType(bestType[0])} — ${(bestType[1].accuracy * 100).toFixed(1)}% accuracy (${bestType[1].count} queries, avg sim ${bestType[1].avg_similarity.toFixed(3)}).` : "—"}</div>
+            <div class="summary-box"><strong>Weakest-Performing Type</strong>${weakestType ? `${labelType(weakestType[0])} — ${(weakestType[1].accuracy * 100).toFixed(1)}% accuracy (${weakestType[1].count} queries, avg sim ${weakestType[1].avg_similarity.toFixed(3)}).` : "—"}</div>
+            <div class="summary-box"><strong>Common Mistake Areas</strong>${esc(topErrSummary)} — mostly heavy paraphrases with low word overlap and short queries landing just below τ.</div>
+          </div>
+          <ul class="summary-list">
+            <li><strong>Current limitations:</strong> TF-IDF relies on shared words and character chunks, so semantic paraphrases (e.g., <em>therapist</em> vs. <em>counselor</em>) score lower. Cosine similarity measures vector closeness, not a calibrated probability.</li>
+            <li><strong>Future improvements:</strong> Add richer paraphrases/phrase synonyms (e.g., <em>checked again → revaluation</em>), refine the physical-location guard for online portal queries (e.g., <em>"where can I find my exam marks?"</em>), and optionally add lightweight sentence embeddings alongside TF-IDF.</li>
+          </ul>
+        </div>`;
+
+      renderErrorRows("all");
+      $("#err-filter").addEventListener("change", (e) => renderErrorRows(e.target.value));
+    }
+
+    // --- Settings ---
+    async function loadConfig() {
+      const cfg = await (await fetch("/api/config")).json();
+      $("#cfg-tau").value = cfg.similarity_threshold;
+      $("#cfg-tau-val").textContent = Number(cfg.similarity_threshold).toFixed(2);
+      $("#cfg-topk").value = cfg.top_k;
+      $("#cfg-margin").value = cfg.ambiguity_margin;
+    }
+    $("#cfg-tau").addEventListener("input", (e) => ($("#cfg-tau-val").textContent = Number(e.target.value).toFixed(2)));
+    $("#cfg-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      await fetch("/api/config", {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          similarity_threshold: Number($("#cfg-tau").value),
+          top_k: Number($("#cfg-topk").value),
+          ambiguity_margin: Number($("#cfg-margin").value),
+        }),
+      });
+      showToast("Saved settings to config.json!");
+    });
+
+    // Boot
+    renderMessages();
+    fetch("/api/health").then((r) => r.json()).then((h) => {
+      $("#subtitle").textContent = `TF-IDF + Cosine Similarity · ${h.kb.total_entries} FAQs · τ = ${h.retrieval.similarity_threshold}`;
+    });
+  </script>
+</body>
+</html>
